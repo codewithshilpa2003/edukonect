@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edukonect | Education Consultancy &amp; Admission Guidance</title>
+  <meta name="description" content="Edukonect Education Consultancy helps students with admission guidance for Nursing, Pharmacy, Medical, Engineering, Management, Agriculture & Law courses.">
+  <meta property="og:title" content="Edukonect | Education Consultancy">
+  <meta property="og:description" content="सही कोर्स, सही कॉलेज, सही मार्गदर्शन — Nursing, Pharmacy, Management, Engineering, Agriculture & Law admission counselling at Edukonect Education Consultancy.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/edukonect-logo.png">
+  <link rel="icon" type="image/png" href="assets/images/edukonect-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Header (.ca-nav — Career Ashram Structure) -->
+  <header class="ca-nav nav-root">
+    <div class="nav-inner">
+      <a class="n-logo" href="index.html">
+        <img class="n-logo__img" src="assets/images/edukonect-logo.png" alt="Edukonect Education Consultancy">
+      </a>
+
+      <nav class="n-links hide-nav" aria-label="Primary Navigation">
+        <div class="n-nav-item">
+          <a class="n-link active" href="index.html">Home</a>
+        </div>
+        <div class="n-nav-item">
+          <button type="button" class="n-link" aria-expanded="false">
+            About
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="n-dropdown n-dropdown--sm">
+            <div class="n-dropdown__label">Edukonect Consultancy</div>
+            <a class="n-dropdown__item" href="about.html">About Consultancy</a>
+            <a class="n-dropdown__item" href="team.html">हमारी टीम &amp; Director Message</a>
+            <a class="n-dropdown__item" href="gallery.html">Photo Gallery &amp; Reviews</a>
+          </div>
+        </div>
+        <div class="n-nav-item">
+          <button type="button" class="n-link" aria-expanded="false">
+            Courses
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="n-dropdown">
+            <div class="n-dropdown__label">Course-Wise Admission Guidance (28+ Programs)</div>
+            <div class="n-dropdown__grid">
+              <a class="n-dropdown__item" href="course-detail.html?course=gnm">GNM Nursing <span class="n-dropdown__hot">HOT</span></a>
+              <a class="n-dropdown__item" href="course-detail.html?course=anm">ANM Nursing</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bsc-nursing">B.Sc Nursing <span class="n-dropdown__hot">HOT</span></a>
+              <a class="n-dropdown__item" href="course-detail.html?course=dpharma">D.Pharm</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bpharma">B.Pharm</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bpt">BPT / Paramedical</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=mbbs">MBBS / BDS</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bams">BAMS / BHMS</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=polytechnic">Polytechnic</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=btech">B.Tech / M.Tech</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bca">BCA / MCA</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=mba">BBA / MBA / PGDM</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=bsc-agriculture">B.Sc Agriculture</a>
+              <a class="n-dropdown__item" href="course-detail.html?course=law">LAW (BA/BBA-LLB)</a>
+              <a class="n-dropdown__item" href="courses.html" style="color:var(--gold-light);font-weight:700;">All 28 Courses →</a>
+            </div>
+          </div>
+        </div>
+        <div class="n-nav-item">
+          <a class="n-link" href="course-finder.html">Course Finder</a>
+        </div>
+        <div class="n-nav-item">
+          <button type="button" class="n-link" aria-expanded="false">
+            Guides
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="n-dropdown n-dropdown--sm">
+            <div class="n-dropdown__label">Admission Planning</div>
+            <a class="n-dropdown__item" href="admission-guides.html">All Admission Guides</a>
+            <a class="n-dropdown__item" href="admission-guides.html#courses-after-12th">Courses After 12th</a>
+            <a class="n-dropdown__item" href="admission-guides.html#eligibility-guide">Eligibility Guide</a>
+            <a class="n-dropdown__item" href="admission-guides.html#admission-process-2026">Admission Process 2026</a>
+            <a class="n-dropdown__item" href="admission-guides.html#documents-checklist">Documents Checklist</a>
+            <a class="n-dropdown__item" href="admission-guides.html#scholarship-guidance">Scholarship Guidance</a>
+          </div>
+        </div>
+        <div class="n-nav-item">
+          <a class="n-link" href="pricing.html">Fees</a>
+        </div>
+        <div class="n-nav-item">
+          <a class="n-link" href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <div class="n-actions">
+        <button type="button" class="n-icon-btn" data-open-search aria-label="Search Courses and Colleges">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a class="n-ghost hide-sm" href="tel:9580001268" title="Call 9580001268">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          9580001268
+        </a>
+        <a class="n-cta hide-sm" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <button type="button" id="mobileMenuBtn" class="n-icon-btn show-nav-mobile" aria-expanded="false" aria-label="Toggle Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobileNavPanel" class="n-mobile-panel">
+      <div class="n-mobile-brand">
+        <img src="assets/images/edukonect-logo.png" alt="Edukonect Education Consultancy">
+      </div>
+      <div class="n-mobile-panel__section">
+        <div class="n-mobile-panel__grid">
+          <a class="n-mobile-panel__link" href="index.html">Home</a>
+          <a class="n-mobile-panel__link" href="course-finder.html">Course Finder</a>
+          <a class="n-mobile-panel__link" href="pricing.html">Fee Structure</a>
+          <a class="n-mobile-panel__link" href="gallery.html">Gallery &amp; Reviews</a>
+          <a class="n-mobile-panel__link" href="registration.html">Registration</a>
+          <a class="n-mobile-panel__link" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="n-mobile-group">
+        <button type="button" class="n-mobile-group-btn">About Edukonect <span>▾</span></button>
+        <div class="n-mobile-group-list">
+          <a class="n-mobile-panel__link" href="about.html">About Consultancy</a>
+          <a class="n-mobile-panel__link" href="team.html">हमारी टीम</a>
+          <a class="n-mobile-panel__link" href="team.html#director-message">Director Message</a>
+        </div>
+      </div>
+      <div class="n-mobile-group">
+        <button type="button" class="n-mobile-group-btn">Popular Courses (28+) <span>▾</span></button>
+        <div class="n-mobile-group-list">
+          <a class="n-mobile-panel__link" href="courses.html">All 28 Courses</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=gnm">GNM Nursing</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=anm">ANM Nursing</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=bsc-nursing">B.Sc Nursing</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=dpharma">D.Pharm</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=btech">B.Tech</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=mba">MBA / BBA</a>
+          <a class="n-mobile-panel__link" href="course-detail.html?course=law">LAW</a>
+        </div>
+      </div>
+      <div class="n-mobile-group">
+        <button type="button" class="n-mobile-group-btn">Admission Guides <span>▾</span></button>
+        <div class="n-mobile-group-list">
+          <a class="n-mobile-panel__link" href="admission-guides.html">All Guides</a>
+          <a class="n-mobile-panel__link" href="admission-guides.html#courses-after-12th">After 12th</a>
+          <a class="n-mobile-panel__link" href="admission-guides.html#documents-checklist">Documents</a>
+          <a class="n-mobile-panel__link" href="admission-guides.html#scholarship-guidance">Scholarship</a>
+        </div>
+      </div>
+      <div class="n-mobile-panel__divider"></div>
+      <div class="n-mobile-panel__actions">
+        <a class="n-cta" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer">WhatsApp: 9235006155</a>
+        <a class="n-ghost" href="tel:9580001268">Call: 9580001268</a>
+        <a class="n-ghost" href="tel:9235006155">Alt: 9235006155</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Search Overlay (.ca-so) -->
+  <div id="veSearchOverlay" class="ca-so" role="dialog" aria-modal="true" aria-label="Search Vaishali Education">
+    <div class="so__topbar">
+      <div class="so__bar-inner">
+        <div class="so__input-wrap">
+          <input id="veSearchInput" type="text" placeholder="Search courses (GNM, B.Sc Nursing, D.Pharm, B.Tech, MBA), guides or colleges...">
+          <svg class="so__input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <button id="veSearchClose" type="button" class="so__close" aria-label="Close Search">✕</button>
+      </div>
+    </div>
+    <div class="so__body">
+      <div id="veSearchResults" class="so__body-inner"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO SHOWCASE CAROUSEL (.carousel-root) -->
+    <section id="heroCarousel" class="carousel-root" aria-label="Edukonect Education Consultancy Showcase">
+      <div class="slide-count"><span id="heroSlideIndex">01</span> / 03</div>
+      <div class="carousel-strip">
+        <!-- Slide 1 -->
+        <div class="carousel-slide" aria-hidden="false">
+          <img src="assets/img/slider/slider-1.jpg" alt="Edukonect Education Consultancy campus and student guidance">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <div class="slide-tag"><span class="slide-tag-dot"></span> Edukonect • Education Consultancy</div>
+            <h1 class="slide-h1">सही कोर्स, सही कॉलेज, <em>सही मार्गदर्शन</em></h1>
+            <p class="slide-sub">एडमिशन प्रोसेस आसान — Nursing, Pharmacy, Medical, Management, Engineering, Agriculture और Law कोर्स में भरोसेमंद एडमिशन गाइडेंस।</p>
+            <div class="slide-ctas">
+              <a class="btn-primary" href="courses.html">सभी कोर्स देखें →</a>
+              <a class="btn-ghost" href="registration.html">रजिस्ट्रेशन करें</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-slide" aria-hidden="true">
+          <img src="assets/img/slider/slider-2.jpg" alt="College library and student study support">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <div class="slide-tag"><span class="slide-tag-dot"></span> स्टडी सपोर्ट और सही गाइडेंस</div>
+            <h2 class="slide-h1">कॉलेज चयन और <em>काउंसलिंग आसान</em></h2>
+            <p class="slide-sub">काउंसलिंग + डॉक्यूमेंटेशन सपोर्ट — अपनी योग्यता के अनुसार 28+ कोर्सेस की तुलना करें और सही विकल्प चुनें।</p>
+            <div class="slide-ctas">
+              <a class="btn-primary" href="course-finder.html">कोर्स फाइंडर खोलें →</a>
+              <a class="btn-ghost" href="contact.html">संपर्क करें</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-slide" aria-hidden="true">
+          <img src="assets/img/slider/slider-3.webp" alt="College selection and admission counselling">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <div class="slide-tag"><span class="slide-tag-dot"></span> विश्वसनीय और प्रोफेशनल सपोर्ट</div>
+            <h2 class="slide-h1">सीट, फीस और <em>प्रोसेस क्लियर</em></h2>
+            <p class="slide-sub">दस्तावेज़ चेकलिस्ट, वेरिफिकेशन, बिहार स्टूडेंट क्रेडिट कार्ड एवं छात्रवृत्ति मार्गदर्शन — हर कदम पर पारदर्शी सहायता।</p>
+            <div class="slide-ctas">
+              <a class="btn-primary" href="admission-guides.html">एडमिशन गाइड देखें →</a>
+              <a class="btn-ghost" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer">WhatsApp पर पूछें</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="carousel-arrow carousel-arrow-left" aria-label="Previous slide">‹</button>
+      <button type="button" class="carousel-arrow carousel-arrow-right" aria-label="Next slide">›</button>
+
+      <div class="carousel-dots">
+        <button type="button" class="carousel-dot active" aria-label="Slide 1"></button>
+        <button type="button" class="carousel-dot" aria-label="Slide 2"></button>
+        <button type="button" class="carousel-dot" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="thumb-strip">
+        <button type="button" class="thumb-item active" aria-label="Select Slide 1"><img src="assets/img/slider/slider-1.jpg" alt="Slide 1"></button>
+        <button type="button" class="thumb-item" aria-label="Select Slide 2"><img src="assets/img/slider/slider-2.jpg" alt="Slide 2"></button>
+        <button type="button" class="thumb-item" aria-label="Select Slide 3"><img src="assets/img/slider/slider-3.webp" alt="Slide 3"></button>
+      </div>
+
+      <div class="progress-bar"></div>
+    </section>
+
+    <!-- 1B. STUDENT BENEFITS & FACILITIES (.benefits-root) -->
+    <section class="benefits-root" id="student-benefits" aria-labelledby="benefitsHeading">
+      <div class="container-max">
+        <div class="benefits-header">
+          <div class="section-pill"><span class="section-pill-dot"></span> Student Support &amp; Facilities</div>
+          <h2 id="benefitsHeading" class="cs-heading">Student Benefits &amp; <span class="cs-heading-accent">Facilities</span></h2>
+          <p class="cs-sub">Dedicated support designed to make quality education guided, accessible, and affordable for every student.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- Featured Card 1: Free Counselling Services -->
+          <article class="benefit-card benefit-card--featured">
+            <div class="benefit-card__top">
+              <div class="benefit-icon benefit-icon--gold" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h8"/><path d="M8 14h4"/></svg>
+              </div>
+              <span class="benefit-badge">Priority Support</span>
+            </div>
+            <h3 class="benefit-title">Free Counselling Services</h3>
+            <p class="benefit-desc">Get expert guidance and personalized counselling to help you choose the right course, career path and educational opportunities.</p>
+            <div class="benefit-foot">
+              <a class="benefit-cta" href="#contact-experts">Get Free Counselling →</a>
+            </div>
+          </article>
+
+          <!-- Featured Card 2: 100% Scholarship -->
+          <article class="benefit-card benefit-card--featured benefit-card--scholarship">
+            <div class="benefit-card__top">
+              <div class="benefit-icon benefit-icon--gold" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <span class="benefit-badge benefit-badge--highlight">100% Scholarship</span>
+            </div>
+            <h3 class="benefit-title">100% Scholarship</h3>
+            <p class="benefit-desc">Scholarship support to help students access educational opportunities and pursue their academic goals.</p>
+            <div class="benefit-foot">
+              <a class="benefit-cta" href="admission-guides.html#scholarship-guidance">Check Scholarship Guidance →</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Free Uniform -->
+          <article class="benefit-card benefit-card--standard">
+            <div class="benefit-icon benefit-icon--navy" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+            <h3 class="benefit-title">Free Uniform</h3>
+            <p class="benefit-desc">Eligible students receive free uniforms to support their education and reduce additional expenses.</p>
+          </article>
+
+          <!-- Card 4: Free Online Study Materials -->
+          <article class="benefit-card benefit-card--standard">
+            <div class="benefit-icon benefit-icon--navy" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="benefit-title">Free Online Study Materials</h3>
+            <p class="benefit-desc">Access useful study notes, learning resources and online study materials to support your preparation.</p>
+          </article>
+
+          <!-- Card 5: Online/Offline Flexible Classes -->
+          <article class="benefit-card benefit-card--standard benefit-card--last">
+            <div class="benefit-icon benefit-icon--navy" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="m9 10 2 2 4-4"/></svg>
+            </div>
+            <h3 class="benefit-title">Online/Offline Flexible Classes</h3>
+            <p class="benefit-desc">Learn through online or offline classes with flexible learning options according to your convenience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUALIFICATION STUDY PATHWAYS STRIP (.cityc-root) -->
+    <section class="cityc-root" id="ve-course-paths">
+      <div class="cityc-orb-1"></div>
+      <div class="cityc-orb-2"></div>
+      <div class="cityc-grid-bg"></div>
+      <div class="container-max">
+        <div class="cityc-header">
+          <div class="cityc-eyebrow"><span class="cityc-dot-pulse"></span> सही कोर्स चुनने का रास्ता</div>
+          <h2 class="cityc-heading">अपनी योग्यता के अनुसार <em>सही कोर्स चुनें</em></h2>
+          <p class="cityc-sub">अपनी पढ़ाई और करियर की रुचि के आधार पर उपलब्ध कोर्स देखें और सही विकल्प की तुलना करें।</p>
+        </div>
+
+        <div class="cityc-grid">
+          <a class="cityc-card-inner" href="course-finder.html?qualification=after-10th">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 class="cityc-name">10वीं के बाद</h3>
+            <p class="cityc-desc">पॉलिटेक्निक और चुनिंदा डिप्लोमा कोर्स</p>
+          </a>
+
+          <a class="cityc-card-inner" href="course-finder.html?qualification=after-12th-pcb">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+            </div>
+            <h3 class="cityc-name">12वीं PCB के बाद</h3>
+            <p class="cityc-desc">नर्सिंग, मेडिकल, फार्मेसी और हेल्थकेयर</p>
+          </a>
+
+          <a class="cityc-card-inner" href="course-finder.html?qualification=after-12th-pcm">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <h3 class="cityc-name">12वीं PCM के बाद</h3>
+            <p class="cityc-desc">इंजीनियरिंग, टेक्नोलॉजी और फार्मेसी विकल्प</p>
+          </a>
+
+          <a class="cityc-card-inner" href="course-finder.html?qualification=after-12th-any">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3 class="cityc-name">12वीं किसी भी स्ट्रीम से</h3>
+            <p class="cityc-desc">मैनेजमेंट, कंप्यूटर, लॉ और हॉस्पिटैलिटी</p>
+          </a>
+
+          <a class="cityc-card-inner" href="course-finder.html?qualification=graduate-any">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3 class="cityc-name">ग्रेजुएशन के बाद</h3>
+            <p class="cityc-desc">MBA, MCA, PGDM और उच्च शिक्षा के विकल्प</p>
+          </a>
+
+          <a class="cityc-card-inner" href="course-finder.html?qualification=nursing-qualified">
+            <div class="cityc-img-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="cityc-name">नर्सिंग उत्तीर्ण छात्रों के लिए</h3>
+            <p class="cityc-desc">पोस्ट बेसिक और M.Sc नर्सिंग के विकल्प</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. POPULAR COURSES SHOWCASE (.cs-root) -->
+    <section class="cs-root" id="popular-courses">
+      <div class="container-max">
+        <div style="text-align:center;">
+          <div class="section-pill"><span class="section-pill-dot"></span> Handpicked Course Guidance</div>
+          <h2 class="cs-heading">लोकप्रिय कोर्स व <span class="cs-heading-accent">एडमिशन मार्गदर्शन</span></h2>
+          <p class="cs-sub">मुख्य विकल्प देखें या सभी 28+ कोर्सेस की पूरी सूची, पात्रता, फीस और दस्तावेज़ विवरण खोलें।</p>
+
+          <div id="homeCoursesTabs" class="cs-tabs" role="tablist" aria-label="Course Category Filter">
+            <button type="button" class="cs-tab active" data-filter="all">सभी</button>
+            <button type="button" class="cs-tab" data-filter="medical">मेडिकल व नर्सिंग</button>
+            <button type="button" class="cs-tab" data-filter="engineering">इंजीनियरिंग व IT</button>
+            <button type="button" class="cs-tab" data-filter="agriculture">एग्रीकल्चर</button>
+            <button type="button" class="cs-tab" data-filter="management">मैनेजमेंट</button>
+            <button type="button" class="cs-tab" data-filter="law">लॉ</button>
+          </div>
+        </div>
+
+        <div id="homeCoursesGrid" class="cs-grid"></div>
+
+        <div style="text-align:center;margin-top:34px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+          <a class="cf-card-btn-navy" href="courses.html" style="width:auto;padding:13px 28px;border-radius:100px;">सभी 28+ कोर्स देखें →</a>
+          <a class="cf-card-btn-gold" href="course-finder.html" style="width:auto;padding:13px 28px;border-radius:100px;">सही कोर्स खोजें (Course Finder)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT VAISHALI EDUCATION & BROWSE BY CATEGORY (.cf-root) -->
+    <section class="cf-root" id="about-consultancy">
+      <div class="cf-hero">
+        <div class="cf-hero-grid"></div>
+        <div class="cf-hero-inner">
+          <div class="cf-eyebrow"><span class="cityc-dot-pulse"></span> Vaishali Educational Welfare Trust • Patna</div>
+          <h2 class="cf-h1">वैशाली एजुकेशन के साथ चुनें <em>सही करियर</em> और <span class="cf-sky">सही कॉलेज</span></h2>
+          <p class="cf-hero-sub">
+            वैशाली एजुकेशनल वेलफेयर ट्रस्ट (Vaishali Education) पटना, बिहार की अग्रणी एडमिशन काउंसलिंग और करियर गाइडेंस संस्था है। हमारा उद्देश्य छात्रों को सही कोर्स चयन, सही कॉलेज चयन, दस्तावेज़ चेकलिस्ट और पारदर्शी एडमिशन प्रक्रिया के माध्यम से भरोसेमंद मार्गदर्शन देना है।
+          </p>
+          <div class="cf-hero-ctas">
+            <a class="cf-btn-gold" href="about.html">हमारे बारे में विस्तार से जानें</a>
+            <a class="cf-btn-ghost" href="#contact-experts">फ्री काउंसलिंग प्राप्त करें</a>
+          </div>
+          <div class="cf-stats">
+            <div>
+              <div class="cf-stat-num">896</div>
+              <div class="cf-stat-label">वर्तमान विद्यार्थी</div>
+            </div>
+            <div>
+              <div class="cf-stat-num">13</div>
+              <div class="cf-stat-label">सालों का अनुभव</div>
+            </div>
+            <div>
+              <div class="cf-stat-num">7,896</div>
+              <div class="cf-stat-label">पासआउट विद्यार्थी</div>
+            </div>
+            <div>
+              <div class="cf-stat-num">60</div>
+              <div class="cf-stat-label">सपोर्ट टीम</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cf-section">
+        <div class="cf-section-head">
+          <div class="section-pill"><span class="section-pill-dot"></span> 8 Course Categories</div>
+          <h2 class="cf-section-h2">Browse by <span>Category</span></h2>
+          <p class="cs-sub">Nursing, Pharmacy, Medical, Engineering, Computer Applications, Management, Agriculture और Law के सभी कोर्स।</p>
+        </div>
+
+        <div id="homeCategoriesGrid" class="cf-grid"></div>
+
+        <div class="cf-cta-banner">
+          <div class="cf-hero-grid"></div>
+          <div style="position:relative;z-index:1;">
+            <h2 class="cf-cta-h2">सही कोर्स या कॉलेज चुनने में <em>मदद चाहिए?</em></h2>
+            <p class="cf-cta-sub">अपनी योग्यता, बजट और लक्ष्य के अनुसार व्यक्तिगत काउंसलिंग, दस्तावेज़ सूची और कॉलेज तुलना सहायता प्राप्त करें।</p>
+            <div class="cf-cta-btns">
+              <a class="cf-btn-gold" href="registration.html">ऑनलाइन रजिस्ट्रेशन करें</a>
+              <a class="cf-btn-ghost" href="pricing.html">फीस संरचना (Fee Details) देखें</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE SMART COURSE FINDER (.cp-root) -->
+    <section class="cp-root" id="homeCourseFinder">
+      <div class="cp-wrap">
+        <div class="cp-hero">
+          <div class="cf-hero-grid"></div>
+          <div style="position:relative;z-index:1;">
+            <div class="cp-icon-orb">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="cf-eyebrow"><span class="cityc-dot-pulse"></span> Smart Admission Planning</div>
+            <h2 class="cp-h1">Course Finder <em>2026</em></h2>
+            <p class="cf-hero-sub" style="margin-bottom:0;">अपनी वर्तमान योग्यता और करियर की रुचि चुनकर उपयुक्त कोर्स, अवधि और पात्रता तुरंत देखें।</p>
+          </div>
+        </div>
+
+        <div class="cp-card">
+          <div class="cp-controls-grid">
+            <div>
+              <label class="cp-label" for="homeQualSelect">Current Qualification</label>
+              <select id="homeQualSelect" class="cp-select" data-finder-qual>
+                <option value="all">All Qualifications</option>
+                <option value="after-10th">After 10th</option>
+                <option value="after-12th-pcb">12th PCB</option>
+                <option value="after-12th-pcm">12th PCM</option>
+                <option value="after-12th-any">12th Any Stream</option>
+                <option value="graduate-any">After Graduation</option>
+                <option value="nursing-qualified">Nursing Qualified</option>
+                <option value="engineering-graduate">Engineering Graduate</option>
+              </select>
+            </div>
+            <div>
+              <label class="cp-label" for="homeIntSelect">Career Interest</label>
+              <select id="homeIntSelect" class="cp-select" data-finder-interest>
+                <option value="all">All Interests</option>
+                <option value="nursing">Nursing</option>
+                <option value="healthcare">Healthcare</option>
+                <option value="pharmacy">Pharmacy</option>
+                <option value="medical">Medical</option>
+                <option value="engineering">Engineering</option>
+                <option value="computer">Computer &amp; IT</option>
+                <option value="management">Management</option>
+                <option value="agriculture">Agriculture</option>
+                <option value="law">Law</option>
+                <option value="hospitality">Hospitality</option>
+              </select>
+            </div>
+            <div>
+              <label class="cp-label" for="homeSearchInput">Search Course</label>
+              <input id="homeSearchInput" type="text" class="cp-input" placeholder="e.g. GNM, D.Pharm, B.Tech..." data-finder-search>
+            </div>
+          </div>
+        </div>
+
+        <div class="cp-results-box">
+          <div class="cp-results-header">
+            <h3 class="cp-results-title">Suitable Course Options</h3>
+            <span class="cp-results-count" data-finder-count>28 Matching Courses</span>
+          </div>
+          <div data-finder-results style="max-height:420px;overflow-y:auto;"></div>
+        </div>
+
+        <div class="cp-info">
+          <div class="cp-info-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            महत्वपूर्ण सूचना (Important Note)
+          </div>
+          <p>Vaishali Education केवल admission guidance और process support प्रदान करता है। Final admission, seat availability, scholarship approval और college acceptance वर्तमान सरकारी/विश्वविद्यालय नियमों, पात्रता एवं दस्तावेज़ सत्यापन पर निर्भर करता है।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PHOTO GALLERY & SOCIAL CHANNELS -->
+    <section class="ve-gallery-section" id="gallery-social">
+      <div class="container-max">
+        <div style="text-align:center;">
+          <div class="section-pill"><span class="section-pill-dot"></span> Campus &amp; Activities</div>
+          <h2 class="cs-heading">फोटो <span class="cs-heading-accent">गैलरी</span></h2>
+          <p class="cs-sub">इमेज पर क्लिक करके बड़ा (zoom) देखें।</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery1.jpg" data-lightbox-caption="Vaishali Education Student Counselling Session">
+            <img src="assets/img/gallery/gallery1.jpg" alt="Vaishali Education gallery photo 1" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery2.jpg" data-lightbox-caption="College Campus & Academic Activities">
+            <img src="assets/img/gallery/gallery2.jpg" alt="Vaishali Education gallery photo 2" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery3.jpg" data-lightbox-caption="Nursing & Healthcare Training Support">
+            <img src="assets/img/gallery/gallery3.jpg" alt="Vaishali Education gallery photo 3" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery4.jpg" data-lightbox-caption="Document Verification & Admission Helpdesk">
+            <img src="assets/img/gallery/gallery4.jpg" alt="Vaishali Education gallery photo 4" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery5.jpg" data-lightbox-caption="Campus Visit & Student Support">
+            <img src="assets/img/gallery/gallery5.jpg" alt="Vaishali Education gallery photo 5" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+          <div class="gallery-item" data-lightbox-src="assets/img/gallery/gallery6.jpg" data-lightbox-caption="Vaishali Education Student Outreach">
+            <img src="assets/img/gallery/gallery6.jpg" alt="Vaishali Education gallery photo 6" loading="lazy">
+            <div class="gallery-overlay">Zoom Image</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:26px;">
+          <a href="gallery.html" class="cc-btn-primary" style="display:inline-flex;padding:12px 28px;border-radius:100px;">और अधिक देखें (Gallery &amp; Reviews) →</a>
+        </div>
+
+        <!-- Official Social Media Cards -->
+        <div style="text-align:center;margin-top:56px;">
+          <h2 class="cs-heading" style="font-size:clamp(1.4rem,3vw,2rem);">वैशाली एजुकेशन से <span class="cs-heading-accent">जुड़े रहें</span></h2>
+          <p class="cs-sub">एडमिशन की खबरें, कॉलेज अपडेट और छात्रों की कहानियाँ हमारे आधिकारिक पेज पर देखें।</p>
+        </div>
+
+        <div class="social-grid">
+          <div class="social-card">
+            <span class="social-badge" style="background:rgba(21,93,252,0.1);color:#155dfc;">Facebook</span>
+            <h3 style="font-family:'Playfair Display',serif;color:var(--navy);font-size:1.15rem;">VAISHALI EDUCATION, PATNA</h3>
+            <p style="font-size:0.88rem;color:var(--slate-600);flex:1;">कॉलेज की नई जानकारी, प्रवेश से जुड़ी खबरें और जरूरी सूचनाएँ हमारे Facebook पेज पर देखें।</p>
+            <a href="https://www.facebook.com/vaishalieducation" target="_blank" rel="noopener noreferrer" class="cc-btn-primary" style="flex:none;">पेज फॉलो करें ↗</a>
+          </div>
+          <div class="social-card">
+            <span class="social-badge" style="background:rgba(227,0,118,0.1);color:#e30076;">Instagram • रील्स और अपडेट</span>
+            <h3 style="font-family:'Playfair Display',serif;color:var(--navy);font-size:1.15rem;">@VAISHALIEDUCATIONPATNA</h3>
+            <p style="font-size:0.88rem;color:var(--slate-600);flex:1;">कोर्स की जानकारी, एडमिशन अपडेट और छात्रों के अनुभव हमारी पोस्ट और रील्स में देखें।</p>
+            <a href="https://www.instagram.com/vaishalieducationpatna/" target="_blank" rel="noopener noreferrer" class="cc-btn-apply" style="flex:none;">प्रोफाइल फॉलो करें ↗</a>
+          </div>
+          <div class="social-card">
+            <span class="social-badge" style="background:rgba(228,0,20,0.1);color:#e40014;">YouTube</span>
+            <h3 style="font-family:'Playfair Display',serif;color:var(--navy);font-size:1.15rem;">@VAISHALIEDUCATIONPATNA</h3>
+            <p style="font-size:0.88rem;color:var(--slate-600);flex:1;">कोर्स, कॉलेज और एडमिशन की जानकारी आसान भाषा में समझें। सभी वीडियो हमारे YouTube चैनल पर देखें।</p>
+            <a href="https://www.youtube.com/@VaishaliEducationPatna" target="_blank" rel="noopener noreferrer" class="cc-btn-primary" style="flex:none;">चैनल देखें ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TALK TO OUR EXPERTS, LEADERSHIP TEAM & QUICK ENQUIRY (.cg-root) -->
+    <section class="cg-root" id="contact-experts">
+      <div class="container-max">
+        <div class="cg-layout">
+          <div class="cg-left">
+            <span class="cg-eyebrow">हमारी सहायता टीम • Expert Counselling</span>
+            <h2 class="cg-h2">अपनी जरूरत के अनुसार <span>सही विभाग से बात करें</span></h2>
+            <p class="cg-lead">सही जानकारी, सही समय पर निर्णय और छात्रों को गलत कॉलेज या गलत प्रक्रिया से बचाना ही हमारी प्राथमिकता है।</p>
+
+            <ul class="cg-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Nursing / Pharmacy / Paramedical / Engineering / Management कोर्स में guidance
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                दस्तावेज़ (Documents) चेकलिस्ट, वेरिफिकेशन और प्रोसेस सपोर्ट
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                सीट उपलब्धता और eligibility के अनुसार सही कॉलेज विकल्प
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Bihar Student Credit Card एवं छात्रवृत्ति प्रक्रिया पर मार्गदर्शन
+              </li>
+            </ul>
+
+            <div class="cg-contacts">
+              <div class="cg-contact-row">
+                <div class="cg-icon-pill bg-blue">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="cg-contact-label">Calling Numbers</div>
+                  <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+                    <a class="cg-contact-val" href="tel:9580001268">9580001268</a>
+                    <span style="color:var(--slate-400);">|</span>
+                    <a class="cg-contact-val" href="tel:9235006155">9235006155</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cg-contact-row">
+                <div class="cg-icon-pill" style="background:#16a34a;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </div>
+                <div>
+                  <div class="cg-contact-label">WhatsApp Support</div>
+                  <a class="cg-contact-val" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer">9235006155 (Chat on WhatsApp ↗)</a>
+                </div>
+              </div>
+
+              <div class="cg-contact-row">
+                <div class="cg-icon-pill bg-orange">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <div class="cg-contact-label">Official Email</div>
+                  <a class="cg-contact-val" href="mailto:imvikasvandana@gmail.com">imvikasvandana@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="cg-contact-row">
+                <div class="cg-icon-pill bg-emerald">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="cg-contact-label">Office Address</div>
+                  <span class="cg-contact-val" style="display:block;">Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cg-right">
+            <!-- Leadership Mini Cards -->
+            <div class="team-mini-grid">
+              <div class="team-mini-card">
+                <img src="assets/img/team/birendra-kumar-chairman-profile.jpeg" alt="Birendra Kumar - संस्थापक एवं प्रबंध निदेशक">
+                <div>
+                  <strong style="color:var(--navy);font-size:0.94rem;display:block;">Birendra Kumar</strong>
+                  <span style="font-size:0.75rem;color:#a97820;font-weight:700;display:block;">संस्थापक एवं प्रबंध निदेशक</span>
+                  <a href="tel:9580001268" style="font-size:0.74rem;color:var(--sky);font-weight:700;">Call: 9580001268</a>
+                </div>
+              </div>
+              <div class="team-mini-card">
+                <img src="assets/img/team/raushan-kumar-admission-director-profile.jpeg" alt="Raushan Kumar - अध्यक्ष (Chairman)">
+                <div>
+                  <strong style="color:var(--navy);font-size:0.94rem;display:block;">Raushan Kumar</strong>
+                  <span style="font-size:0.75rem;color:#a97820;font-weight:700;display:block;">अध्यक्ष (Chairman &amp; Director)</span>
+                  <a href="tel:9235006155" style="font-size:0.75rem;color:var(--sky);font-weight:700;">Call: 9235006155</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Validated Counselling Enquiry Form -->
+            <div class="form-card">
+              <h3>निःशुल्क काउंसलिंग कॉल का अनुरोध करें</h3>
+              <p style="font-size:0.86rem;color:var(--slate-500);margin-bottom:18px;">अपना नाम, मोबाइल नंबर और पसंदीदा कोर्स बताएं। हमारी एडमिशन टीम आपसे संपर्क करेगी।</p>
+              <form class="ve-enquiry-form" novalidate>
+                <div class="f-grid-2">
+                  <div class="f-field">
+                    <label for="homeEnqName">विद्यार्थी का पूरा नाम *</label>
+                    <input id="homeEnqName" name="student_name" type="text" placeholder="अपना पूरा नाम लिखें" required>
+                    <div class="f-error">कृपया सही नाम लिखें (कम से कम 2 अक्षर)।</div>
+                  </div>
+                  <div class="f-field">
+                    <label for="homeEnqPhone">मोबाइल नंबर (10 अंक) *</label>
+                    <input id="homeEnqPhone" name="mobile" type="tel" placeholder="10 अंकों का मोबाइल नंबर" required>
+                    <div class="f-error">कृपया मान्य 10 अंकों का मोबाइल नंबर दर्ज करें।</div>
+                  </div>
+                </div>
+                <div class="f-grid-2">
+                  <div class="f-field">
+                    <label for="homeEnqCourse">किस कोर्स में रुचि है? *</label>
+                    <input id="homeEnqCourse" name="course" type="text" placeholder="उदाहरण: GNM Nursing / B.Tech" required>
+                    <div class="f-error">कृपया कोर्स का नाम दर्ज करें।</div>
+                  </div>
+                  <div class="f-field">
+                    <label for="homeEnqEmail">ईमेल पता (वैकल्पिक)</label>
+                    <input id="homeEnqEmail" name="email" type="email" placeholder="आपका ईमेल पता">
+                    <div class="f-error">कृपया मान्य ईमेल पता दर्ज करें।</div>
+                  </div>
+                </div>
+                <div class="f-field">
+                  <label for="homeEnqMsg">आपका सवाल (वैकल्पिक)</label>
+                  <textarea id="homeEnqMsg" name="message" rows="2" placeholder="पसंदीदा कॉलेज, स्थान या एडमिशन से जुड़ा सवाल लिखें"></textarea>
+                </div>
+                <button type="submit" class="f-submit">काउंसलिंग कॉल का अनुरोध करें →</button>
+                <div class="form-success-box" role="status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. STUDENT REVIEWS SPOTLIGHT (.testi-root) -->
+    <section class="testi-root" id="ve-reviews">
+      <div class="testi-wrap">
+        <div style="text-align:center;margin-bottom:36px;">
+          <span class="cg-eyebrow" style="margin-bottom:10px;">★ Student Reviews • छात्र प्रतिक्रिया ★</span>
+          <h2 class="cs-heading">छात्रों के <span class="cs-heading-accent">अनुभव</span></h2>
+          <p class="cs-sub">काउंसलिंग, दस्तावेज़ और एडमिशन सहायता से जुड़े छात्रों के साझा अनुभव।</p>
+        </div>
+
+        <div id="testiSpotlightCard" class="testi-card">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote id="testiQuote" class="testi-quote">“काउंसलिंग clear थी और डॉक्यूमेंट checklist बहुत help हुआ।”</blockquote>
+          <div class="testi-footer">
+            <div id="testiAvatar" class="testi-avatar">A</div>
+            <div>
+              <p id="testiName" style="font-weight:700;color:var(--slate-900);font-size:1rem;">Aditi</p>
+              <p id="testiMeta" style="color:var(--slate-500);font-size:0.84rem;">GNM • Patna • Fast Support</p>
+            </div>
+            <div class="testi-nav">
+              <button type="button" id="testiPrevBtn" class="testi-nav-btn prev" aria-label="Previous review">‹</button>
+              <button type="button" id="testiNextBtn" class="testi-nav-btn next" aria-label="Next review">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="testiAvatarPills" class="testi-pills"></div>
+
+        <div style="text-align:center;margin-top:24px;">
+          <a href="gallery.html#reviews" class="cc-btn-primary" style="display:inline-flex;padding:11px 26px;border-radius:100px;">अधिक रिव्यू देखें (Student Reviews) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FREQUENTLY ASKED QUESTIONS (.faq-root) -->
+    <section class="faq-root" id="faqs">
+      <div class="container-max">
+        <div style="text-align:center;">
+          <div class="section-pill"><span class="section-pill-dot"></span> Quick Questions</div>
+          <h2 class="cs-heading">सामान्य प्रश्न <span class="cs-heading-accent">(FAQs)</span></h2>
+          <p class="cs-sub">एडमिशन प्रक्रिया, पात्रता, दस्तावेज़ और कॉलेज चयन से जुड़े महत्वपूर्ण सवालों के जवाब।</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>वैशाली एजुकेशन एडमिशन प्रक्रिया में किस प्रकार मदद करता है?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Vaishali Education (Vaishali Educational Welfare Trust) छात्रों को सही कोर्स चयन, eligibility check, कॉलेज तुलना (location, fees, facilities, recognition), दस्तावेज़ चेकलिस्ट तैयारी और आवेदन/काउंसलिंग फॉलो-अप में step-by-step मार्गदर्शन देता है।</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>क्या वैशाली एजुकेशन एडमिशन या छात्रवृत्ति की गारंटी देता है?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">नहीं। वैशाली एजुकेशन केवल काउंसलिंग और प्रक्रिया मार्गदर्शन प्रदान करता है। अंतिम प्रवेश, सीट आवंटन और छात्रवृत्ति स्वीकृति संबंधित कॉलेज, विश्वविद्यालय, परिषद या सरकारी प्राधिकरण के नियमों, पात्रता और दस्तावेज़ सत्यापन पर निर्भर करती है।</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>एडमिशन के लिए सामान्यतः कौन-कौन से दस्तावेज़ (Documents) आवश्यक होते हैं?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">सामान्यतः Class 10 और 12 की मार्कशीट/सर्टिफिकेट, ग्रेजुएशन मार्कशीट (PG के लिए), आधार कार्ड या वैध पहचान पत्र, पासपोर्ट साइज फोटो, मोबाइल नंबर, ईमेल, TC/Migration और लागू होने पर जाति/आय/निवास प्रमाण पत्र आवश्यक होते हैं।</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>क्या 12वीं के बाद बिना विज्ञान (Arts/Commerce) वाले छात्र भी प्रोफेशनल कोर्स चुन सकते हैं?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">हाँ। Arts और Commerce के छात्र अपनी पात्रता और कॉलेज नियमों के अनुसार ANM (Girls), GNM, BCA, BBA, Hotel Management, Hospital Management और Integrated Law (BA-LLB / BBA-LLB) जैसे कोर्स देख सकते हैं।</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>क्या कॉलेज चुनने से पहले मान्यता और फीस की जांच करना जरूरी है?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">जी हाँ। एडमिशन से पहले कॉलेज से मौजूदा सत्र की संबद्धता, संबंधित नियामक की स्वीकृति (UGC / INC / PCI / AICTE जहाँ लागू हो), कुल फीस विवरण और प्रवेश नियम लिखित में अवश्य जांचें।</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER (.footer-root) -->
+  <footer class="footer-root">
+    <div class="footer-glow"></div>
+    <div class="footer-stats-band">
+      <div class="container-max">
+        <div class="footer-stats-grid">
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div style="font-size:1.5rem;font-weight:800;">896</div>
+            <div style="font-size:0.78rem;color:#94a3b8;">वर्तमान विद्यार्थी</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <div style="font-size:1.5rem;font-weight:800;">13 साल</div>
+            <div style="font-size:0.78rem;color:#94a3b8;">अनुभव</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div style="font-size:1.5rem;font-weight:800;">7,896</div>
+            <div style="font-size:0.78rem;color:#94a3b8;">पासआउट विद्यार्थी</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div style="font-size:1.5rem;font-weight:800;">28+</div>
+            <div style="font-size:0.78rem;color:#94a3b8;">कोर्स विकल्प</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="container-max">
+        <div class="footer-cols">
+          <div>
+            <div class="footer-col-title">
+              <div class="footer-col-icon">🎓</div>
+              Top Courses
+            </div>
+            <ul class="footer-links">
+              <li><a class="footer-link-hover" href="course-detail.html?course=gnm"><span>› GNM Nursing (Bihar)</span><span class="footer-hot">HOT</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=anm"><span>› ANM Nursing (Bihar)</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=bsc-nursing"><span>› B.Sc Nursing (Bihar)</span><span class="footer-hot">HOT</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=dpharma"><span>› D.Pharm</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=bpharma"><span>› B.Pharm</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=polytechnic"><span>› Polytechnic</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=btech"><span>› B.Tech / BCA / MBA</span></a></li>
+              <li><a class="footer-link-hover" href="course-detail.html?course=hospital-management"><span>› Hospital Management</span></a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">
+              <div class="footer-col-icon">🔗</div>
+              ज़रूरी लिंक
+            </div>
+            <ul class="footer-links">
+              <li><a class="footer-link-hover" href="index.html">› होम (Home)</a></li>
+              <li><a class="footer-link-hover" href="about.html">› हमारे बारे में (About Us)</a></li>
+              <li><a class="footer-link-hover" href="team.html">› हमारी टीम व डायरेक्टर संदेश</a></li>
+              <li><a class="footer-link-hover" href="courses.html">› सभी कोर्स (All Courses)</a></li>
+              <li><a class="footer-link-hover" href="course-finder.html">› कोर्स फाइंडर (Course Finder)</a></li>
+              <li><a class="footer-link-hover" href="pricing.html">› फीस विवरण (Pricing)</a></li>
+              <li><a class="footer-link-hover" href="gallery.html">› फोटो गैलरी व रिव्यू</a></li>
+              <li><a class="footer-link-hover" href="registration.html">› छात्र रजिस्ट्रेशन</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">
+              <div class="footer-col-icon">📋</div>
+              Guides &amp; Policies
+            </div>
+            <ul class="footer-links">
+              <li><a class="footer-link-hover" href="admission-guides.html">› एडमिशन गाइड्स (Guides)</a></li>
+              <li><a class="footer-link-hover" href="admission-guides.html#courses-after-12th">› Courses After 12th Bihar</a></li>
+              <li><a class="footer-link-hover" href="admission-guides.html#eligibility-guide">› Eligibility Guide</a></li>
+              <li><a class="footer-link-hover" href="admission-guides.html#documents-checklist">› Documents Checklist</a></li>
+              <li><a class="footer-link-hover" href="admission-guides.html#scholarship-guidance">› Scholarship Guidance</a></li>
+              <li><a class="footer-link-hover" href="contact.html#privacy">› Privacy Policy</a></li>
+              <li><a class="footer-link-hover" href="contact.html#terms">› Terms &amp; Conditions</a></li>
+              <li><a class="footer-link-hover" href="contact.html#refund">› Cancellation &amp; Refund Policy</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-logo-wrap">
+              <img src="assets/images/edukonect-logo.png" alt="Edukonect Education Consultancy">
+            </div>
+            <p style="font-size:0.84rem;color:#cbd5e1;line-height:1.6;margin-bottom:12px;">
+              Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India.
+            </p>
+            <p style="font-size:0.86rem;margin-bottom:6px;">
+              📞 <a href="tel:9580001268" style="color:var(--gold-light);font-weight:700;">9580001268</a> &nbsp;|&nbsp;
+              <a href="tel:9235006155" style="color:var(--gold-light);font-weight:700;">9235006155</a>
+            </p>
+            <p style="font-size:0.86rem;margin-bottom:12px;">
+              ✉ <a href="mailto:imvikasvandana@gmail.com" style="color:#cbd5e1;">imvikasvandana@gmail.com</a>
+            </p>
+            <a href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer" class="n-cta" style="width:fit-content;">WhatsApp: 9235006155</a>
+            <div class="footer-social-pills">
+              <a class="social-pill" href="https://www.facebook.com/vaishalieducation" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+              <a class="social-pill" href="https://www.instagram.com/vaishalieducationpatna/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+              <a class="social-pill" href="https://www.youtube.com/@VaishaliEducationPatna" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+              <a class="social-pill" href="https://g.co/kgs/4YizXg5" target="_blank" rel="noopener noreferrer" aria-label="Google Business Profile">G</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container-max">
+        <div class="footer-bottom-inner">
+          <span>© 2026 Edukonect Education Consultancy. All Rights Reserved.</span>
+          <span>Helpline: <a href="tel:9580001268" style="color:var(--gold-light);font-weight:700;">9580001268</a> | WhatsApp: <a href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light);font-weight:700;">9235006155</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="galleryLightbox" class="ca-modal" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="ca-modal-card">
+      <button id="lightboxClose" type="button" class="ca-modal-close" aria-label="Close Preview">✕</button>
+      <img id="lightboxImg" src="assets/img/gallery/gallery1.jpg" alt="Gallery Zoom" style="width:100%;max-height:78vh;object-fit:contain;background:#0D1B3E;">
+      <div id="lightboxCaption" style="padding:12px 18px;font-size:0.9rem;font-weight:600;color:var(--navy);background:#fff;"></div>
+    </div>
+  </div>
+
+  <!-- Floating Desktop Actions -->
+  <div class="floating-wa-wrap">
+    <a class="float-circle float-wa" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat 9235006155">WA</a>
+    <a class="float-circle float-call" href="tel:9580001268" aria-label="Call 9580001268">☎</a>
+    <button id="scrollTopBtn" type="button" class="float-circle float-top" aria-label="Scroll to top">↑</button>
+  </div>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar">
+    <a class="mobile-sticky-call" href="tel:9580001268">☎ Call 9580001268</a>
+    <a class="mobile-sticky-wa" href="https://wa.me/9235006155" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
