@@ -1,6 +1,6 @@
 /* ==========================================================================
-   VAISHALI EDUCATION - VERIFIED CONTENT DATA STORE
-   Source: https://vaishalieducation.com/ (No invented data or statistics)
+   EDUKONECT EDUCATION CONSULTANCY - VERIFIED CONTENT DATA STORE
+   Official Brand: Edukonect — Education Consultancy (Rampur, Jaunpur, UP)
    ========================================================================== */
 window.VE_DATA = {
   brand: {
@@ -17,19 +17,13 @@ window.VE_DATA = {
     emailHref: "mailto:imvikasvandana@gmail.com",
     address: "Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India.",
     addressShort: "Pathak Complex, 1st Floor, Rampur, Jaunpur, UP – 222203",
-    logo: "assets/images/edukonect-logo.png",
-    social: {
-      facebook: "https://www.facebook.com/vaishalieducation",
-      instagram: "https://www.instagram.com/vaishalieducationpatna/",
-      youtube: "https://www.youtube.com/@VaishaliEducationPatna",
-      google: "https://g.co/kgs/4YizXg5"
-    }
+    logo: "assets/images/edukonect-logo.png"
   },
 
   stats: [
-    { value: "896", label: "वर्तमान विद्यार्थी (Current Students)" },
+    { value: "896", label: "एडमिशन सपोर्ट (Students Guided)" },
     { value: "13+", label: "सालों का अनुभव (Years Experience)" },
-    { value: "7,896+", label: "पासआउट विद्यार्थी (Passout Students)" },
+    { value: "7,896+", label: "सफल मार्गदर्शन (Students Assisted)" },
     { value: "28+", label: "कोर्स विकल्प (Course Guidance)" }
   ],
 
@@ -37,29 +31,29 @@ window.VE_DATA = {
     {
       name: "Birendra Kumar",
       role: "संस्थापक एवं प्रबंध निदेशक (Founder & Managing Director)",
-      badge: "संस्थापक नेतृत्व",
-      location: "पटना, बिहार",
+      badge: "काउंसलिंग नेतृत्व",
+      location: "रामपुर, जौनपुर, उत्तर प्रदेश",
       phoneDisplay: "9580001268 / 9235006155",
-      bio: "संस्था की शुरुआत से जुड़े हैं और बेहतर शिक्षा सहायता, टीम संचालन तथा आगे की योजना का नेतृत्व करते हैं।",
+      bio: "Edukonect Education Consultancy के माध्यम से छात्र मार्गदर्शन, टीम संचालन तथा प्रवेश सहायता का नेतृत्व करते हैं।",
       image: "assets/img/team/birendra-kumar-chairman-profile.jpeg"
     },
     {
       name: "Raushan Kumar",
       role: "अध्यक्ष / डायरेक्टर (Chairman & Director)",
       badge: "संस्थागत नेतृत्व",
-      location: "Jaunpur / Patna",
+      location: "Rampur, Jaunpur, UP",
       phoneDisplay: "9580001268 / 9235006155",
-      bio: "संस्था के कामकाज पर नजर रखते हैं और यह सुनिश्चित करते हैं कि छात्रों को सही और पारदर्शी सहायता मिले।",
+      bio: "कंसल्टेंसी कार्यप्रणाली पर नजर रखते हैं और यह सुनिश्चित करते हैं कि छात्रों को सही और पारदर्शी प्रवेश सहायता मिले।",
       image: "assets/img/team/raushan-kumar-admission-director-profile.jpeg"
     }
   ],
 
   directorMessage: [
-    "शिक्षा केवल डिग्री प्राप्त करने का माध्यम नहीं है, बल्कि यह जीवन को सही दिशा देने का सबसे सशक्त साधन है। इसी सोच के साथ वैशाली एजुकेशनल वेलफेयर ट्रस्ट (Vaishali Education) की स्थापना की गई।",
+    "शिक्षा केवल डिग्री प्राप्त करने का माध्यम नहीं है, बल्कि यह जीवन को सही दिशा देने का सबसे सशक्त साधन है। इसी सोच के साथ Edukonect Education Consultancy छात्रों को सही शैक्षणिक मार्गदर्शन देने के लिए समर्पित है।",
     "हर वर्ष हजारों छात्र 12वीं या स्नातक के बाद अपने करियर को लेकर असमंजस में रहते हैं। गलत जानकारी, अधूरी सलाह और जल्दबाज़ी में लिया गया निर्णय उनके भविष्य को प्रभावित कर सकता है। हमारा उद्देश्य ऐसे ही छात्रों को सही मार्गदर्शन देना है — ईमानदारी और पारदर्शिता के साथ।",
-    "वैशाली एजुकेशन में हम केवल एडमिशन नहीं कराते, बल्कि छात्र की योग्यता, रुचि, आर्थिक स्थिति और भविष्य की संभावनाओं को ध्यान में रखकर सही कोर्स और सही कॉलेज का सुझाव देते हैं। Nursing, Pharmacy, Paramedical, Engineering और Management जैसे क्षेत्रों में हमारा अनुभव और नेटवर्क छात्रों के लिए एक मजबूत सहारा बनता है।",
+    "Edukonect में हम छात्र की योग्यता, रुचि, आर्थिक स्थिति और भविष्य की संभावनाओं को ध्यान में रखकर सही कोर्स और उपयुक्त कॉलेज के विकल्पों की जानकारी देते हैं। Nursing, Pharmacy, Paramedical, Engineering और Management जैसे क्षेत्रों में हमारा अनुभव छात्रों के लिए एक मजबूत सहारा बनता है।",
     "मैं व्यक्तिगत रूप से यह सुनिश्चित करता हूँ कि हमारी टीम हर छात्र और अभिभावक के साथ सम्मान, स्पष्टता और जिम्मेदारी के साथ संवाद करे। हमारा विश्वास है कि यदि प्रक्रिया सही हो, तो परिणाम अपने-आप सही निकलते हैं।",
-    "यदि आप अपने करियर को लेकर गंभीर हैं और सही मार्गदर्शन चाहते हैं, तो Vaishali Education आपका भरोसेमंद साथी बनेगा — आज भी और भविष्य में भी।"
+    "यदि आप अपने करियर को लेकर गंभीर हैं और सही मार्गदर्शन चाहते हैं, तो Edukonect Education Consultancy आपका भरोसेमंद साथी बनेगा — आज भी और भविष्य में भी।"
   ],
 
   pathways: [
@@ -185,18 +179,18 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/gnm.jpg",
       cardImage: "assets/img/courses/gnm.jpg",
       popular: true,
-      description: "GNM Nursing admission guidance in Bihar for 12th students with college selection, eligibility, fees, documents and counselling support.",
+      description: "GNM Nursing admission guidance for 12th students with college selection, eligibility, fees, documents and counselling support.",
       overview: [
         "GNM course healthcare field की जरूरतों को ध्यान में रखकर बनाया गया है, ताकि students को safe और quality patient care की training मिल सके। यह course Nursing profession में strong foundation देता है।",
         "कुल अवधि: 3 वर्ष + 6 महीने अनिवार्य internship। Back/pending session वाले students का admission college + council/university rules, seat availability और document verification के आधार पर process होता है।",
-        "Eligible students के लिए Bihar Student Credit Card और scholarship guidance उपलब्ध है (final approval scheme/authority rules पर निर्भर करता है)।"
+        "Eligible students के लिए scholarship और educational loan guidance उपलब्ध है (final approval scheme/authority rules पर निर्भर करता है)।"
       ],
       subjects: ["Anatomy & Physiology", "Pharmacology", "Medical–Surgical Nursing", "Community Health Nursing", "Child Health Nursing", "Midwifery & Obstetric Nursing"],
       careers: ["Staff Nurse (Government / Private Hospital)", "Clinic / Nursing Home / Community Health Center", "Midwife / Community Health Nurse", "Home Care Nursing"],
       faqs: [
         { q: "Back Session Available का मतलब क्या है?", a: "Back/pending session वाले students का admission rules + eligibility + seat availability और document verification के आधार पर process होता है। हम कोई guarantee claim नहीं करते।" },
         { q: "GNM course की duration कितनी होती है?", a: "GNM सामान्यतः 3 years + 6 months internship होती है (as per rules/college)." },
-        { q: "क्या Bihar Student Credit Card / Scholarship available है?", a: "हाँ — eligible students के लिए guidance available है। Final approval संबंधित authority के rules पर depend करता है।" }
+        { q: "क्या Scholarship / Fee Support available है?", a: "हाँ — eligible students के लिए guidance available है। Final approval संबंधित authority के rules पर depend करता है।" }
       ]
     },
     {
@@ -207,7 +201,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["after-12th-any"],
       interests: ["nursing", "healthcare"],
-      duration: "Usually 2 Years",
+      duration: "2 Years",
       level: "Diploma",
       eligibility: "10+2 (Any Stream) Girls Only, Min Age 17 yrs",
       feeNote: "₹90,000 से शुरू",
@@ -215,7 +209,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/anm.jpg",
       cardImage: "assets/img/courses/anm.jpg",
       popular: true,
-      description: "ANM Nursing admission guidance in Bihar with eligibility, college options, fees, documents, counselling steps and application support from Vaishali Education.",
+      description: "ANM Nursing admission guidance with eligibility, college options, fees, documents, counselling steps and application support from Edukonect Education Consultancy.",
       overview: [
         "ANM course का उद्देश्य students को primary healthcare और community-level services के लिए तैयार करना है। इसमें nursing fundamentals के साथ maternal-child care और practical training शामिल रहती है।",
         "ANM course की कुल अवधि सामान्यतः 2 वर्ष होती है (college/nursing council/university rules के अनुसार)।"
@@ -224,7 +218,7 @@ window.VE_DATA = {
       careers: ["Auxiliary Nurse Midwife (ANM)", "Primary Health Centre / Sub-Centre Support", "Maternal & Child Care Clinic", "Community Health Worker"],
       faqs: [
         { q: "ANM के लिए पात्रता क्या है?", a: "ANM में admission के लिए उम्मीदवार का 12वीं पास होना आवश्यक है। Minimum age सामान्यतः 17 वर्ष मानी जाती है और medical fitness आवश्यक रहती है।" },
-        { q: "Bihar Scholarship की सुविधा है क्या?", a: "हाँ — eligible students के लिए guidance available है। Final approval authority/scheme rules पर depend करता है।" }
+        { q: "Scholarship मार्गदर्शन उपलब्ध है क्या?", a: "हाँ — eligible students के लिए guidance available है। Final approval authority/scheme rules पर depend करता है।" }
       ]
     },
     {
@@ -235,7 +229,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["after-12th-pcb"],
       interests: ["nursing", "healthcare"],
-      duration: "Usually 4 Years",
+      duration: "4 Years",
       level: "Undergraduate",
       eligibility: "10+2 (Biology / PCB)",
       feeNote: "₹5,90,000 से शुरू",
@@ -243,7 +237,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bsc-nursing.jpg",
       cardImage: "assets/img/courses/bsc.jpg",
       popular: true,
-      description: "B.Sc Nursing admission guidance in Bihar with help on eligibility, recognized college options, fees, documents and counselling steps.",
+      description: "B.Sc Nursing admission guidance with help on eligibility, recognized college options, fees, documents and counselling steps.",
       overview: [
         "B.Sc Nursing एक graduate level nursing course है, जिसका उद्देश्य students को professional और skilled nurse के रूप में तैयार करना है। इस course में theory के साथ-साथ intensive practical और clinical training दी जाती है।",
         "B.Sc Nursing course की कुल अवधि सामान्यतः 4 वर्ष होती है (theory + practical + clinical training सहित)।"
@@ -252,7 +246,7 @@ window.VE_DATA = {
       careers: ["Registered Staff Nurse", "ICU / Critical Care Nurse", "Nursing Tutor / Clinical Instructor", "Hospital Nursing Supervisor"],
       faqs: [
         { q: "Back session में admission confirm कब होता है?", a: "जब candidate eligibility meet करता है, documents verify हो जाते हैं, और college/university rules के अनुसार seat/process complete हो जाता है।" },
-        { q: "How can Vaishali Education help with B.Sc Nursing admission?", a: "Vaishali Education helps students understand eligibility, documents, college options, counselling steps and follow-up support for B.Sc Nursing admission in Bihar." }
+        { q: "How can Edukonect Education Consultancy help with B.Sc Nursing admission?", a: "Edukonect Education Consultancy helps students understand eligibility, documents, college options, counselling steps and follow-up support for B.Sc Nursing admission." }
       ]
     },
     {
@@ -263,7 +257,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["nursing-qualified", "nursing-professional"],
       interests: ["nursing", "healthcare"],
-      duration: "Usually 2 Years",
+      duration: "2 Years",
       level: "Undergraduate upgrade",
       eligibility: "10+2 with GNM + RN/RNRM Registration",
       feeNote: "₹1,30,000 से शुरू",
@@ -271,7 +265,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/post-bsc.jpg",
       cardImage: "assets/img/courses/post-bsc.jpg",
       popular: false,
-      description: "Post B.Sc Nursing admission guidance in Bihar for working nurses with eligibility, college comparison, documents and counselling support.",
+      description: "Post B.Sc Nursing admission guidance for working nurses with eligibility, college comparison, documents and counselling support.",
       overview: [
         "कई students GNM के बाद job शुरू कर देते हैं। लेकिन कई जगहों पर degree holders को higher designation, promotion और teaching line में better opportunities मिलती हैं। इसी कारण Post Basic B.Sc Nursing एक upgrade course है।",
         "GNM (Diploma) + PB B.Sc Nursing (Degree Upgrade) से आगे M.Sc Nursing करने, tutor roles और leadership roles के अवसर बढ़ते हैं।"
@@ -291,7 +285,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["nursing-qualified", "nursing-graduate"],
       interests: ["nursing", "healthcare"],
-      duration: "Usually 2 Years (4 Semesters)",
+      duration: "2 Years (4 Semesters)",
       level: "Postgraduate",
       eligibility: "B.Sc / Post Basic B.Sc Nursing + RN/RNRM",
       feeNote: "₹2,50,000 से शुरू",
@@ -299,7 +293,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/msc.jpg",
       cardImage: "assets/img/courses/msc-nursing.jpg",
       popular: false,
-      description: "M.Sc Nursing admission guidance in Bihar for graduate nurses with specialization choice, eligibility, college options and admission support.",
+      description: "M.Sc Nursing admission guidance for graduate nurses with specialization choice, eligibility, college options and admission support.",
       overview: [
         "M.Sc Nursing एक postgraduate (PG) degree course है। यह उन nurses के लिए होता है जो B.Sc/Post Basic Nursing के बाद specialization करना चाहते हैं।",
         "इस course में advanced level पर patient care, teaching methods, hospital management और research skills सिखाई जाती हैं।"
@@ -318,7 +312,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["after-12th-pcb", "after-12th-pcm"],
       interests: ["pharmacy", "healthcare"],
-      duration: "Usually 2 Years",
+      duration: "2 Years",
       level: "Diploma",
       eligibility: "10+2 with Science (PCB / PCM)",
       feeNote: "Total Fees: ₹90,000/-",
@@ -346,7 +340,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["after-12th-pcb", "after-12th-pcm"],
       interests: ["pharmacy", "healthcare"],
-      duration: "Usually 4 Years",
+      duration: "4 Years",
       level: "Undergraduate",
       eligibility: "10+2 with Science (PCB / PCM)",
       feeNote: "₹4,20,000 से शुरू",
@@ -354,7 +348,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bpharma.jpg",
       cardImage: "assets/img/courses/b-pharma.jpg",
       popular: false,
-      description: "B.Pharm admission guidance in Bihar for pharmacy aspirants with eligibility, approved college options, fees and counselling support.",
+      description: "B.Pharm admission guidance for pharmacy aspirants with eligibility, approved college options, fees and counselling support.",
       overview: [
         "B.Pharma pharmaceutical sciences पर आधारित course है, जिसमें students medicines की composition, formulation, manufacturing, quality control और safe use के बारे में सीखते हैं।",
         "यह course pharma industry, hospital pharmacy और regulatory roles के लिए मजबूत आधार तैयार करता है। कुल अवधि सामान्यतः 4 वर्ष होती है।"
@@ -381,7 +375,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/mbbs.jpg",
       cardImage: "assets/img/courses/mbbs.jpg",
       popular: false,
-      description: "MBBS admission guidance in Bihar with counselling support, eligibility review, document help and medical college option guidance.",
+      description: "MBBS admission guidance with counselling support, eligibility review, document help and medical college option guidance.",
       overview: [
         "Important: MBBS admission strictly NEET-UG + Counselling के माध्यम से होता है (Govt/NMC rules के अनुसार)। MBBS में Back Session / Pending Session admission नहीं होता।",
         "MBBS course की कुल अवधि सामान्यतः 5.5 वर्ष होती है, जिसमें 4.5 वर्ष academic study और 1 वर्ष की compulsory internship शामिल होती है।"
@@ -389,7 +383,7 @@ window.VE_DATA = {
       subjects: ["Anatomy & Physiology", "Biochemistry & Pathology", "Pharmacology & Microbiology", "Forensic & Community Medicine", "Internal Medicine & Surgery", "Pediatrics, Obstetrics & Gynaecology"],
       careers: ["Medical Doctor / Physician", "Hospital Medical Officer", "PG Medical Specialization (MD/MS)", "Public Health & Medical Research"],
       faqs: [
-        { q: "How can Vaishali Education help with MBBS admission?", a: "Vaishali Education helps students understand NEET counselling steps, eligibility, documents, and medical college options as per Govt/NMC norms." }
+        { q: "How can Edukonect Education Consultancy help with MBBS admission?", a: "Edukonect Education Consultancy helps students understand NEET counselling steps, eligibility, documents, and medical college options as per Govt/NMC norms." }
       ]
     },
     {
@@ -408,7 +402,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bds.jpg",
       cardImage: "assets/img/courses/bds.jpg",
       popular: false,
-      description: "BDS admission guidance in Bihar with dental college options, eligibility review, counselling support, fees and document help.",
+      description: "BDS admission guidance with dental college options, eligibility review, counselling support, fees and document help.",
       overview: [
         "Important: BDS admission strictly NEET-UG + Counselling के माध्यम से होता है (Govt norms के अनुसार)।",
         "BDS course का उद्देश्य students को qualified dental surgeon के रूप में तैयार करना है। कुल अवधि सामान्यतः 5 वर्ष (4 वर्ष study + 1 वर्ष internship) होती है।"
@@ -427,7 +421,7 @@ window.VE_DATA = {
       tabGroup: "medical",
       qualifications: ["after-12th-pcb"],
       interests: ["medical", "healthcare"],
-      duration: "Usually 5.5 Years",
+      duration: "5.5 Years",
       level: "Undergraduate",
       eligibility: "12th PCB + NEET-UG Qualified",
       feeNote: "As per AYUSH Counselling & College Norms",
@@ -435,7 +429,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bms.jpg",
       cardImage: "assets/img/courses/courses-details/bms.jpg",
       popular: false,
-      description: "BAMS admission guidance in Bihar for Ayurveda aspirants with eligibility, college selection, counselling steps and document support.",
+      description: "BAMS admission guidance for Ayurveda aspirants with eligibility, college selection, counselling steps and document support.",
       overview: [
         "BAMS admission strictly NEET-UG qualify करने के बाद counseling/seat allotment process के माध्यम से होता है।",
         "BAMS course Ayurveda के classical principles के साथ basic medical sciences की understanding develop करता है।"
@@ -462,7 +456,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bhms.jpg",
       cardImage: "assets/img/courses/bhms.jpg",
       popular: false,
-      description: "BHMS admission guidance in Bihar for homeopathy aspirants with eligibility, college options, counselling steps and document help.",
+      description: "BHMS admission guidance for homeopathy aspirants with eligibility, college options, counselling steps and document help.",
       overview: [
         "BHMS admission NEET-UG qualify करने के बाद counseling/seat allotment process के माध्यम से होता है।",
         "BHMS course का उद्देश्य students को qualified homeopathic doctor के रूप में तैयार करना है। कुल अवधि सामान्यतः 5.5 वर्ष (4.5 वर्ष academic + 1 वर्ष internship) होती है।"
@@ -489,7 +483,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bpt.jpg",
       cardImage: "assets/img/courses/bpt.jpg",
       popular: false,
-      description: "BPT admission guidance in Bihar for physiotherapy students with eligibility, college options, fees, documents and counselling support.",
+      description: "BPT admission guidance for physiotherapy students with eligibility, college options, fees, documents and counselling support.",
       overview: [
         "BPT (Bachelor of Physiotherapy) में आप body movement, exercise therapy और injury rehabilitation सीखते हैं। यह course उन students के लिए अच्छा है जो medical field में career चाहते हैं।",
         "BPT में lab और clinical exposure सबसे महत्वपूर्ण होता है — हम verified options, fees clarity और documents support के साथ सहायता करते हैं।"
@@ -516,7 +510,7 @@ window.VE_DATA = {
       image: "assets/img/courses/paramedical.jpg",
       cardImage: "assets/img/courses/paramedical.jpg",
       popular: false,
-      description: "Paramedical admission guidance in Bihar for DMLT, BMLT, OT, X-Ray, Dialysis, ECG, Dresser and Allied Health courses.",
+      description: "Paramedical admission guidance for DMLT, BMLT, OT, X-Ray, Dialysis, ECG, Dresser and Allied Health courses.",
       overview: [
         "Paramedical courses में आप hospital support work सीखते हैं — Lab (DMLT/BMLT), OT Technician, X-Ray/Radiology (DMRT/BRIT), Dialysis, ECG, Dresser और Occupational Therapy आदि।",
         "Pricing page के अनुसार: Dresser (1 Yr, ₹30,000 से शुरू), DMLT/DOTA/DMR X-Ray (2 Yrs, ₹45,000 से शुरू), D. Sanitary Inspector (₹50,000 से शुरू), BMLT/BOTT/BRIT (4.5 Yrs, ₹1,80,000 से शुरू)।"
@@ -544,7 +538,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/hospital-management.jpg",
       cardImage: "assets/img/courses/hospital-management.jpg",
       popular: false,
-      description: "Hospital Management admission guidance in Bihar with course options, college selection, eligibility, fees and career counselling support.",
+      description: "Hospital Management admission guidance with course options, college selection, eligibility, fees and career counselling support.",
       overview: [
         "Hospital Management course का उद्देश्य students को healthcare sector में administrative और managerial roles के लिए तैयार करना है — Operations, HR, Front Office, Patient Relations, Quality, Admin और Billing coordination।",
         "यह course medical और non-medical दोनों background वाले students के लिए उपयोगी हो सकता है।"
@@ -563,7 +557,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["after-10th"],
       interests: ["engineering", "technology"],
-      duration: "Usually 3 Years (6 Semesters)",
+      duration: "3 Years (6 Semesters)",
       level: "Diploma",
       eligibility: "10th Pass (Lateral entry after 12th in select institutes)",
       feeNote: "Institute & Branch Wise",
@@ -571,7 +565,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/polytechnic.jpg",
       cardImage: "assets/img/courses/Polytechnic.jpg",
       popular: true,
-      description: "Polytechnic admission guidance in Bihar for diploma engineering students with branch choice, eligibility, fees and counselling support.",
+      description: "Polytechnic admission guidance for diploma engineering students with branch choice, eligibility, fees and counselling support.",
       overview: [
         "Polytechnic course का मुख्य उद्देश्य students को practical knowledge और industry-ready technical skills देना है। यह course उन छात्रों के लिए उपयोगी है जो जल्दी job पाना चाहते हैं या engineering में practical experience चाहते हैं।",
         "प्रमुख branches में Civil, Mechanical, Electrical, Electronics, Computer Science, Automobile और IT शामिल हैं।"
@@ -590,7 +584,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["after-12th-pcm"],
       interests: ["engineering", "technology"],
-      duration: "Usually 4 Years (8 Semesters)",
+      duration: "4 Years (8 Semesters)",
       level: "Undergraduate",
       eligibility: "12th Science (Physics, Chemistry, Mathematics) / Lateral Entry for Diploma",
       feeNote: "College & Branch Wise",
@@ -598,7 +592,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/b-tech.jpg",
       cardImage: "assets/img/courses/b-tech.jpg",
       popular: true,
-      description: "B.Tech admission guidance in Bihar for engineering branches, college options, eligibility, fees, documents and counselling support.",
+      description: "B.Tech admission guidance for engineering branches, college options, eligibility, fees, documents and counselling support.",
       overview: [
         "B.Tech course का उद्देश्य students को engineering और technology के क्षेत्र में industry-ready professional बनाना है। कुल अवधि सामान्यतः 4 वर्ष (8 semesters) होती है और Polytechnic diploma holders के लिए lateral entry का विकल्प भी रहता है।",
         "प्रमुख branches में CSE, Mechanical, Electrical, Civil, ECE और IT शामिल हैं।"
@@ -606,7 +600,7 @@ window.VE_DATA = {
       subjects: ["Computer Science Engineering (CSE)", "Mechanical Engineering", "Civil Engineering", "Electrical Engineering", "Electronics & Communication (ECE)", "Information Technology (IT)"],
       careers: ["Software Engineer / Developer", "Core Civil / Mechanical / Electrical Engineer", "Project & Design Engineer", "Higher Studies (M.Tech / MBA)"],
       faqs: [
-        { q: "Which B.Tech branch is best?", a: "The best branch depends on interest, marks, career goal and college availability. Vaishali Education helps compare branch options before choosing." }
+        { q: "Which B.Tech branch is best?", a: "The best branch depends on interest, marks, career goal and college availability. Edukonect Education Consultancy helps compare branch options before choosing." }
       ]
     },
     {
@@ -617,7 +611,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["engineering-graduate"],
       interests: ["engineering", "technology"],
-      duration: "Usually 2 Years (4 Semesters)",
+      duration: "2 Years (4 Semesters)",
       level: "Postgraduate",
       eligibility: "B.Tech / B.E. or equivalent engineering degree",
       feeNote: "College & Specialization Wise",
@@ -625,7 +619,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/m-tech.jpg",
       cardImage: "assets/img/courses/m-tech.jpg",
       popular: false,
-      description: "M.Tech admission guidance in Bihar for engineering graduates with branch selection, eligibility, college options and counselling help.",
+      description: "M.Tech admission guidance for engineering graduates with branch selection, eligibility, college options and counselling help.",
       overview: [
         "M.Tech course का उद्देश्य students को engineering और technology के advanced level पर expertise प्रदान करना है — research, innovation और real-world problem solving पर विशेष ध्यान।"
       ],
@@ -643,7 +637,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["after-12th-pcm"],
       interests: ["aviation-marine", "engineering"],
-      duration: "Usually 4 Years (B.Tech / B.E.)",
+      duration: "4 Years (B.Tech / B.E.)",
       level: "Undergraduate",
       eligibility: "12th Science (Physics, Chemistry, Mathematics)",
       feeNote: "Institute Wise",
@@ -669,7 +663,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["after-12th-pcm"],
       interests: ["aviation-marine", "engineering"],
-      duration: "Usually 4 Years (B.Tech / B.E.)",
+      duration: "4 Years (B.Tech / B.E.)",
       level: "Undergraduate",
       eligibility: "12th PCM + Medical Fitness (DG Shipping Norms)",
       feeNote: "Institute Wise",
@@ -677,7 +671,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/marinal.jpg",
       cardImage: "assets/img/courses/marine-engineering.jpg",
       popular: false,
-      description: "Marine Engineering admission guidance with eligibility, college options, fees, document help and counselling support from Vaishali Education.",
+      description: "Marine Engineering admission guidance with eligibility, college options, fees, document help and counselling support from Edukonect Education Consultancy.",
       overview: [
         "Marine Engineering course का उद्देश्य students को commercial ships, cargo vessels, oil tankers और offshore platforms के mechanical और electrical systems को design, operate और maintain करने के लिए तैयार करना है।"
       ],
@@ -695,7 +689,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["after-12th-any"],
       interests: ["computer", "technology"],
-      duration: "Usually 3 Years (6 Semesters)",
+      duration: "3 Years (6 Semesters)",
       level: "Undergraduate",
       eligibility: "12th Pass (Maths requirement varies by college)",
       feeNote: "College Wise",
@@ -703,7 +697,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bca.jpg",
       cardImage: "assets/img/courses/bca.jpg",
       popular: false,
-      description: "BCA admission guidance in Bihar for computer application students with college options, eligibility, fees and career counselling.",
+      description: "BCA admission guidance for computer application students with college options, eligibility, fees and career counselling.",
       overview: [
         "BCA course का उद्देश्य students को IT और software industry के लिए तैयार करना है। इसमें computer programming, application development, web development और database management की practical training दी जाती है।"
       ],
@@ -721,7 +715,7 @@ window.VE_DATA = {
       tabGroup: "engineering",
       qualifications: ["graduate-any"],
       interests: ["computer", "technology"],
-      duration: "Usually 2 Years",
+      duration: "2 Years",
       level: "Postgraduate",
       eligibility: "Graduation (Maths/CS requirement varies by university)",
       feeNote: "University Wise",
@@ -729,7 +723,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/mca.jpg",
       cardImage: "assets/img/courses/mca.jpg",
       popular: false,
-      description: "MCA admission guidance in Bihar for graduates with eligibility review, college comparison, fees, documents and counselling support.",
+      description: "MCA admission guidance for graduates with eligibility review, college comparison, fees, documents and counselling support.",
       overview: [
         "MCA course का उद्देश्य students को IT industry के advanced technical roles के लिए तैयार करना है — software development, system design, cloud, data और database management।"
       ],
@@ -747,7 +741,7 @@ window.VE_DATA = {
       tabGroup: "management",
       qualifications: ["after-12th-any"],
       interests: ["management", "business"],
-      duration: "Usually 3 Years (6 Semesters)",
+      duration: "3 Years (6 Semesters)",
       level: "Undergraduate",
       eligibility: "12th Pass (Arts, Commerce or Science)",
       feeNote: "College Wise",
@@ -755,7 +749,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bba.jpg",
       cardImage: "assets/img/courses/bba.jpg",
       popular: false,
-      description: "BBA admission guidance in Bihar for management aspirants with college options, eligibility, fees, documents and career counselling.",
+      description: "BBA admission guidance for management aspirants with college options, eligibility, fees, documents and career counselling.",
       overview: [
         "BBA course का उद्देश्य students को corporate world और business environment के लिए तैयार करना है। Arts, Commerce और Science किसी भी stream के छात्र आवेदन कर सकते हैं।"
       ],
@@ -773,7 +767,7 @@ window.VE_DATA = {
       tabGroup: "management",
       qualifications: ["graduate-any"],
       interests: ["management", "business"],
-      duration: "Usually 2 Years",
+      duration: "2 Years",
       level: "Postgraduate",
       eligibility: "Graduation (Any Stream) + Entrance/Merit per Institute",
       feeNote: "Institute & Specialization Wise",
@@ -781,7 +775,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/mba.jpg",
       cardImage: "assets/img/courses/mba.jpg",
       popular: true,
-      description: "MBA admission guidance in Bihar with management college comparison, eligibility, specialization choice, fees and counselling support.",
+      description: "MBA admission guidance with management college comparison, eligibility, specialization choice, fees and counselling support.",
       overview: [
         "MBA course का उद्देश्य students को corporate world और business management roles के लिए तैयार करना है। CAT/MAT/CMAT/XAT या merit route के अनुसार सही pathway और specialization चुनने में हम मार्गदर्शन करते हैं।"
       ],
@@ -799,7 +793,7 @@ window.VE_DATA = {
       tabGroup: "management",
       qualifications: ["graduate-any"],
       interests: ["management", "business"],
-      duration: "Usually 1 to 2 Years",
+      duration: "1 to 2 Years",
       level: "Postgraduate diploma",
       eligibility: "Graduation (Marks & Entrance per Institute)",
       feeNote: "Institute Wise",
@@ -807,14 +801,14 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/mba.jpg",
       cardImage: "assets/img/courses/mba.jpg",
       popular: false,
-      description: "PGDM admission guidance in Bihar with management institute options, specialization choice, eligibility, documents and counselling support.",
+      description: "PGDM admission guidance with management institute options, specialization choice, eligibility, documents and counselling support.",
       overview: [
         "PGDM (Post Graduate Diploma in Management) management field का career-focused program है, जिसमें business, leadership, finance, marketing, HR, operations और analytics के practical concepts पढ़ाए जाते हैं।"
       ],
       subjects: ["Corporate Leadership", "Finance & Marketing", "HR & Operations", "Business Analytics", "Entrepreneurship"],
       careers: ["Corporate Manager", "Business Development Lead", "Operations & Analytics Specialist"],
       faqs: [
-        { q: "Can Vaishali Education help compare PGDM institutes?", a: "Yes. Students can get support for institute comparison by budget, location, approval, specialization and document readiness." }
+        { q: "Can Edukonect Education Consultancy help compare PGDM institutes?", a: "Yes. Students can get support for institute comparison by budget, location, approval, specialization and document readiness." }
       ]
     },
     {
@@ -833,7 +827,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/hotel-management.jpg",
       cardImage: "assets/img/courses/hotal.jpg",
       popular: false,
-      description: "Hotel Management admission guidance in Bihar with hospitality college options, eligibility, fees, documents and career counselling.",
+      description: "Hotel Management admission guidance with hospitality college options, eligibility, fees, documents and career counselling.",
       overview: [
         "Hotel Management course का उद्देश्य students को hospitality industry के professional roles के लिए तैयार करना है — hotel operations, guest handling, service quality और tourism management।"
       ],
@@ -851,7 +845,7 @@ window.VE_DATA = {
       tabGroup: "agriculture",
       qualifications: ["after-12th-pcb", "after-12th-pcm"],
       interests: ["agriculture", "science"],
-      duration: "Usually 4 Years (8 Semesters)",
+      duration: "4 Years (8 Semesters)",
       level: "Undergraduate",
       eligibility: "12th Science (PCB / PCM)",
       feeNote: "College Wise",
@@ -859,7 +853,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/bsc-agriculture.jpg",
       cardImage: "assets/img/courses/bsc-agriculture.jpg",
       popular: true,
-      description: "B.Sc Agriculture admission guidance in Bihar with agriculture college options, eligibility, documents, fees and counselling support.",
+      description: "B.Sc Agriculture admission guidance with agriculture college options, eligibility, documents, fees and counselling support.",
       overview: [
         "B.Sc Agriculture course का उद्देश्य students को modern और scientific farming के लिए तैयार करना है — Agronomy, Soil Science, Horticulture और Agribusiness में field-based training के साथ।"
       ],
@@ -877,7 +871,7 @@ window.VE_DATA = {
       tabGroup: "agriculture",
       qualifications: ["after-12th-pcm", "after-12th-pcb"],
       interests: ["agriculture", "engineering"],
-      duration: "Usually 4 Years (8 Semesters)",
+      duration: "4 Years (8 Semesters)",
       level: "Undergraduate",
       eligibility: "12th Science (PCM / PCB per university norms)",
       feeNote: "College Wise",
@@ -885,7 +879,7 @@ window.VE_DATA = {
       image: "assets/img/courses/courses-details/b-tech-agriculture.jpg",
       cardImage: "assets/img/courses/b-agriculture.jpg",
       popular: false,
-      description: "Agriculture Engineering admission guidance in Bihar with branch choice, eligibility, college comparison, fees and counselling support.",
+      description: "Agriculture Engineering admission guidance with branch choice, eligibility, college comparison, fees and counselling support.",
       overview: [
         "B.Tech Agriculture course traditional agriculture और modern engineering के बीच एक मजबूत bridge बनाता है — farm machinery, irrigation systems, post-harvest technology और precision farming।"
       ],
@@ -911,7 +905,7 @@ window.VE_DATA = {
       image: "assets/img/courses/law.jpg",
       cardImage: "assets/img/courses/law.jpg",
       popular: true,
-      description: "LAW admission guidance in Bihar for BA-LLB, BBA-LLB, LLB and LLM with eligibility, college options, documents and counselling help.",
+      description: "LAW admission guidance for BA-LLB, BBA-LLB, LLB and LLM with eligibility, college options, documents and counselling help.",
       overview: [
         "BA-LLB, BBA-LLB, 3-Year LLB और LLM के लिए eligibility check, college approval, fee structure और admission counselling support।",
         "12वीं के बाद integrated law (BA-LLB / BBA-LLB) और Graduation के बाद 3-year LLB के विकल्प उपलब्ध हैं।"
@@ -984,46 +978,44 @@ window.VE_DATA = {
   ],
 
   districts: [
-    "Araria", "Arwal", "Aurangabad", "Banka", "Begusarai", "Bhagalpur", "Buxar",
-    "Darbhanga", "East Champaran", "Gaya", "Gopalganj", "Jamui", "Jehanabad",
-    "Khagaria", "Kishanganj", "Kaimur", "Katihar", "Lakhisarai", "Madhubani",
-    "Munger", "Madhepura", "Muzaffarpur", "Nalanda", "Patna", "Purnia", "Rohtas",
-    "Saharsa", "Samastipur", "Sheohar", "Sheikhpura", "Saran", "Sitamarhi",
-    "Supaul", "Siwan"
+    "Jaunpur", "Varanasi", "Prayagraj", "Bhadohi", "Mirzapur", "Azamgarh",
+    "Sultanpur", "Pratapgarh", "Ghazipur", "Ambedkar Nagar", "Lucknow",
+    "Gorakhpur", "Ayodhya", "Kanpur Nagar", "Sonbhadra", "Mau", "Ballia",
+    "Chandauli", "Deoria", "Basti", "Kushinagar", "Other District"
   ],
 
   reviews: [
-    { name: "Aditi", initials: "A", course: "GNM", city: "Patna", tag: "Fast Support", quote: "काउंसलिंग clear थी और डॉक्यूमेंट checklist बहुत help हुआ।" },
-    { name: "Rohit", initials: "R", course: "B.Sc Nursing", city: "Vaishali", tag: "Guided Well", quote: "एडमिशन step-by-step समझाया, time पर updates मिले।" },
-    { name: "Neha", initials: "N", course: "ANM", city: "Hajipur", tag: "Transparent", quote: "सही कॉलेज विकल्प और fee structure transparently बताया।" },
-    { name: "Aman", initials: "A", course: "D.Pharma", city: "Patna", tag: "Quick Reply", quote: "Verification जल्दी हुआ, WhatsApp support responsive रहा।" },
-    { name: "Sana", initials: "S", course: "GNM", city: "Bihar", tag: "Smooth Process", quote: "Hostel/campus info और process clear हुआ।" },
-    { name: "राहुल कुमार", initials: "RK", course: "D.Pharma", city: "Patna, Bihar", tag: "Verified Guidance", quote: "मुझे D.Pharma में एडमिशन के लिए सही जानकारी नहीं मिल रही थी। Vaishali Education ने पूरा प्रोसेस साफ़-साफ़ समझाया और डॉक्यूमेंट से लेकर एडमिशन तक सही guidance मिला।" },
-    { name: "सृष्टि सिंह", initials: "SS", course: "Management", city: "Bihar", tag: "Clear Decision", quote: "कॉलेज selection और eligibility को लेकर confusion था। यहां step-by-step guidance मिली, जिससे decision आसान हुआ और समय पर admission हो गया।" },
-    { name: "सचिन यादव", initials: "SY", course: "GNM", city: "Bihar", tag: "Smooth Process", quote: "GNM/B.Sc Nursing के बारे में सही जानकारी और process support मिला। Team ने बिना जल्दबाज़ी के सब समझाया और admission smoothly हो गया।" },
-    { name: "Sakshi Kumari", initials: "SK", course: "GNM", city: "Patna, Bihar", tag: "Checklist Ready", quote: "Document checklist पहले मिल गया, counselling clear थी, इसलिए process smooth रहा।" },
-    { name: "Ankit Kumar", initials: "AK", course: "GNM", city: "Muzaffarpur, Bihar", tag: "Transparent Fees", quote: "Fees breakup और hostel rules पहले बता दिए, बाद में कोई confusion नहीं।" },
-    { name: "Priya Kumari", initials: "PK", course: "B.Sc Nursing", city: "Purnia, Bihar", tag: "Honest Guidance", quote: "Options compare करके best choose कराया। Honest guidance मिला।" },
-    { name: "Deepak Kumar", initials: "DK", course: "D.Pharma", city: "Patna, Bihar", tag: "Written Clarity", quote: "Fees breakup और payment steps लिखकर दिए। Confusion नहीं हुआ।" },
-    { name: "Bipin Kumar", initials: "BK", course: "B.Pharma", city: "Bhagalpur, Bihar", tag: "College Options", quote: "Course details + college options clearly समझाए। Smooth process रहा।" },
-    { name: "Pritam Kumar", initials: "PK", course: "Paramedical", city: "Purnia, Bihar", tag: "Profile Fit", quote: "Marks के हिसाब से सही course suggest किया। Clear guidance।" },
-    { name: "Esha Kumari", initials: "EK", course: "Engineering", city: "Patna, Bihar", tag: "Time Saved", quote: "Eligibility clear करके सही option बताया। Time बचा।" },
-    { name: "Mohit Kumar", initials: "MK", course: "Management", city: "Patna, Bihar", tag: "Easy Process", quote: "College options compare करके best suggest किया। Easy process।" }
+    { name: "Aditi", initials: "A", course: "GNM", city: "Jaunpur", tag: "Fast Support", quote: "काउंसलिंग clear थी और डॉक्यूमेंट checklist बहुत help हुआ।" },
+    { name: "Rohit", initials: "R", course: "B.Sc Nursing", city: "Varanasi", tag: "Guided Well", quote: "एडमिशन step-by-step समझाया, time पर updates मिले।" },
+    { name: "Neha", initials: "N", course: "ANM", city: "Bhadohi", tag: "Transparent", quote: "सही कॉलेज विकल्प और fee structure transparently बताया।" },
+    { name: "Aman", initials: "A", course: "D.Pharma", city: "Prayagraj", tag: "Quick Reply", quote: "Verification जल्दी हुआ, WhatsApp support responsive रहा।" },
+    { name: "Sana", initials: "S", course: "GNM", city: "Uttar Pradesh", tag: "Smooth Process", quote: "Hostel/college info और process clear हुआ।" },
+    { name: "राहुल कुमार", initials: "RK", course: "D.Pharma", city: "Jaunpur, UP", tag: "Verified Guidance", quote: "मुझे D.Pharma में एडमिशन के लिए सही जानकारी नहीं मिल रही थी। Edukonect Education Consultancy ने पूरा प्रोसेस साफ़-साफ़ समझाया और डॉक्यूमेंट से लेकर एडमिशन तक सही guidance मिला।" },
+    { name: "सृष्टि सिंह", initials: "SS", course: "Management", city: "Uttar Pradesh", tag: "Clear Decision", quote: "कॉलेज selection और eligibility को लेकर confusion था। यहां step-by-step guidance मिली, जिससे decision आसान हुआ और समय पर admission हो गया।" },
+    { name: "सचिन यादव", initials: "SY", course: "GNM", city: "Uttar Pradesh", tag: "Smooth Process", quote: "GNM/B.Sc Nursing के बारे में सही जानकारी और process support मिला। Team ने बिना जल्दबाज़ी के सब समझाया और admission smoothly हो गया।" },
+    { name: "Sakshi Kumari", initials: "SK", course: "GNM", city: "Varanasi, UP", tag: "Checklist Ready", quote: "Document checklist पहले मिल गया, counselling clear थी, इसलिए process smooth रहा।" },
+    { name: "Ankit Kumar", initials: "AK", course: "GNM", city: "Azamgarh, UP", tag: "Transparent Fees", quote: "Fees breakup और hostel rules पहले बता दिए, बाद में कोई confusion नहीं।" },
+    { name: "Priya Kumari", initials: "PK", course: "B.Sc Nursing", city: "Bhadohi, UP", tag: "Honest Guidance", quote: "Options compare करके best choose कराया। Honest guidance मिला।" },
+    { name: "Deepak Kumar", initials: "DK", course: "D.Pharma", city: "Jaunpur, UP", tag: "Written Clarity", quote: "Fees breakup और payment steps लिखकर दिए। Confusion नहीं हुआ।" },
+    { name: "Bipin Kumar", initials: "BK", course: "B.Pharma", city: "Mirzapur, UP", tag: "College Options", quote: "Course details + college options clearly समझाए। Smooth process रहा।" },
+    { name: "Pritam Kumar", initials: "PK", course: "Paramedical", city: "Sultanpur, UP", tag: "Profile Fit", quote: "Marks के हिसाब से सही course suggest किया। Clear guidance।" },
+    { name: "Esha Kumari", initials: "EK", course: "Engineering", city: "Lucknow, UP", tag: "Time Saved", quote: "Eligibility clear करके सही option बताया। Time बचा।" },
+    { name: "Mohit Kumar", initials: "MK", course: "Management", city: "Prayagraj, UP", tag: "Easy Process", quote: "College options compare करके best suggest किया। Easy process।" }
   ],
 
   gallery: [
-    { src: "assets/img/gallery/gallery1.jpg", alt: "Vaishali Education gallery photo 1", caption: "Student Counselling & Guidance Session" },
-    { src: "assets/img/gallery/gallery2.jpg", alt: "Vaishali Education gallery photo 2", caption: "College Campus & Academic Activities" },
-    { src: "assets/img/gallery/gallery3.jpg", alt: "Vaishali Education gallery photo 3", caption: "Nursing & Healthcare Training Support" },
-    { src: "assets/img/gallery/gallery4.jpg", alt: "Vaishali Education gallery photo 4", caption: "Document Verification & Admission Helpdesk" },
-    { src: "assets/img/gallery/gallery5.jpg", alt: "Vaishali Education gallery photo 5", caption: "Campus Visit & Student Support" },
-    { src: "assets/img/gallery/gallery6.jpg", alt: "Vaishali Education gallery photo 6", caption: "Vaishali Education Student Outreach" }
+    { src: "assets/img/gallery/gallery1.jpg", alt: "Edukonect Education Consultancy gallery photo 1", caption: "Student Counselling & Guidance Session" },
+    { src: "assets/img/gallery/gallery2.jpg", alt: "Edukonect Education Consultancy gallery photo 2", caption: "Academic Guidance & College Exploration" },
+    { src: "assets/img/gallery/gallery3.jpg", alt: "Edukonect Education Consultancy gallery photo 3", caption: "Nursing & Healthcare Training Support" },
+    { src: "assets/img/gallery/gallery4.jpg", alt: "Edukonect Education Consultancy gallery photo 4", caption: "Document Verification & Admission Helpdesk" },
+    { src: "assets/img/gallery/gallery5.jpg", alt: "Edukonect Education Consultancy gallery photo 5", caption: "College Visit & Student Support" },
+    { src: "assets/img/gallery/gallery6.jpg", alt: "Edukonect Education Consultancy gallery photo 6", caption: "Edukonect Student Outreach" }
   ],
 
   guides: [
     {
       id: "courses-after-12th",
-      title: "Courses After 12th in Bihar",
+      title: "Courses After 12th",
       summary: "Compare healthcare, pharmacy, medical, engineering, computer, management, law, agriculture and hospitality routes after 12th.",
       points: [
         "Nursing & Healthcare: ANM, GNM, B.Sc Nursing, BPT, Paramedical, Hospital Management",
@@ -1034,7 +1026,7 @@ window.VE_DATA = {
     },
     {
       id: "eligibility-guide",
-      title: "Course Eligibility Guide Bihar",
+      title: "Course Eligibility Guide",
       summary: "Confirm last completed qualification, required subjects (PCB/PCM/Any), marks, age and entrance or counselling conditions before applying.",
       points: [
         "10th Pass: Polytechnic, Dresser and select technician courses",
@@ -1045,7 +1037,7 @@ window.VE_DATA = {
     },
     {
       id: "admission-process-2026",
-      title: "Bihar Admission Process 2026",
+      title: "Admission Process 2026",
       summary: "Clear step-by-step planning from course selection and eligibility checks to college comparison, form review and follow-up.",
       points: [
         "1. Choose target course and confirm qualification & eligibility",
@@ -1076,22 +1068,22 @@ window.VE_DATA = {
     },
     {
       id: "scholarship-guidance",
-      title: "Scholarship & Credit Card Guidance",
+      title: "Scholarship & Fee Guidance",
       summary: "Prepare eligibility details, bank/Aadhaar matching, income/caste/residence documents and safe follow-up steps.",
       points: [
         "Verify whether both the course and institute are eligible under current official scheme rules",
         "Match student name, DOB, Aadhaar, mobile number and bank account details carefully",
-        "Note: Vaishali Education provides documentation guidance; approval depends solely on the competent authority."
+        "Note: Edukonect Education Consultancy provides documentation guidance; approval depends solely on the competent authority."
       ]
     }
   ],
 
   news: [
-    { date: "04 Jun 2026", category: "Management", title: "MBA Admission in Bihar 2026: Eligibility, Colleges and Documents", excerpt: "A practical MBA admission guide for Bihar students covering eligibility, documents, college selection and counselling steps.", image: "assets/img/courses/courses-details/mba.jpg", course: "mba" },
-    { date: "04 Jun 2026", category: "Engineering", title: "B.Tech Admission in Bihar 2026: Branch Selection and Counselling Guide", excerpt: "Understand B.Tech admission planning, branch selection, eligibility, documents and college comparison for Bihar students.", image: "assets/img/courses/courses-details/b-tech.jpg", course: "btech" },
-    { date: "04 Jun 2026", category: "Computer Applications", title: "BCA and MCA Admission Guide for Bihar Students", excerpt: "BCA and MCA admission guidance for students interested in computer applications, software, IT and data-related careers.", image: "assets/img/courses/courses-details/bca.jpg", course: "bca" },
-    { date: "04 Jun 2026", category: "Management", title: "BBA, MBA and PGDM: Which Management Course Should You Choose?", excerpt: "A simple comparison of BBA, MBA and PGDM for students planning management education in Bihar and nearby states.", image: "assets/img/courses/courses-details/bba.jpg", course: "bba" },
-    { date: "04 Jun 2026", category: "Law", title: "Law Admission in Bihar: BA LLB, BBA LLB, LLB and LLM Guide", excerpt: "Understand common law course options, eligibility paths, documents and college selection points before applying.", image: "assets/img/courses/law.jpg", course: "law" },
+    { date: "04 Jun 2026", category: "Management", title: "MBA Admission 2026: Eligibility, Colleges and Documents", excerpt: "A practical MBA admission guide covering eligibility, documents, college selection and counselling steps.", image: "assets/img/courses/courses-details/mba.jpg", course: "mba" },
+    { date: "04 Jun 2026", category: "Engineering", title: "B.Tech Admission 2026: Branch Selection and Counselling Guide", excerpt: "Understand B.Tech admission planning, branch selection, eligibility, documents and college comparison.", image: "assets/img/courses/courses-details/b-tech.jpg", course: "btech" },
+    { date: "04 Jun 2026", category: "Computer Applications", title: "BCA and MCA Admission Guide for IT Aspirants", excerpt: "BCA and MCA admission guidance for students interested in computer applications, software, IT and data-related careers.", image: "assets/img/courses/courses-details/bca.jpg", course: "bca" },
+    { date: "04 Jun 2026", category: "Management", title: "BBA, MBA and PGDM: Which Management Course Should You Choose?", excerpt: "A simple comparison of BBA, MBA and PGDM for students planning management education.", image: "assets/img/courses/courses-details/bba.jpg", course: "bba" },
+    { date: "04 Jun 2026", category: "Law", title: "Law Admission Guide: BA LLB, BBA LLB, LLB and LLM", excerpt: "Understand common law course options, eligibility paths, documents and college selection points before applying.", image: "assets/img/courses/law.jpg", course: "law" },
     { date: "04 Jun 2026", category: "Agriculture", title: "Agriculture Admission Guide: B.Sc Agriculture and B.Tech Agriculture", excerpt: "Course comparison and admission guidance for B.Sc Agriculture and B.Tech Agriculture students.", image: "assets/img/courses/courses-details/bsc-agriculture.jpg", course: "bsc-agriculture" },
     { date: "03 Jan 2026", category: "Nursing", title: "GNM / ANM Admission 2026: Documents and Process", excerpt: "GNM/ANM admission ke liye required documents, verification process aur admission steps ka practical guide.", image: "assets/img/news/news1.jpg", course: "gnm" },
     { date: "02 Jan 2026", category: "Pharmacy", title: "D.Pharm / B.Pharm: Eligibility, Seats and Counselling Update", excerpt: "Pharmacy admission ke liye eligibility, documents, seat availability aur counselling timeline ki jankari.", image: "assets/img/news/news2.jpg", course: "dpharma" },
@@ -1100,12 +1092,12 @@ window.VE_DATA = {
 
   faqs: [
     {
-      q: "वैशाली एजुकेशन एडमिशन प्रक्रिया में किस प्रकार मदद करता है?",
-      a: "Vaishali Education (Vaishali Educational Welfare Trust) छात्रों को सही कोर्स चयन, eligibility check, कॉलेज तुलना (location, fees, facilities, recognition), दस्तावेज़ चेकलिस्ट तैयारी और आवेदन/काउंसलिंग फॉलो-अप में step-by-step मार्गदर्शन देता है।"
+      q: "Edukonect Education Consultancy एडमिशन प्रक्रिया में किस प्रकार मदद करता है?",
+      a: "Edukonect Education Consultancy छात्रों को सही कोर्स चयन, eligibility check, कॉलेज तुलना (location, fees, facilities, recognition), दस्तावेज़ चेकलिस्ट तैयारी और आवेदन/काउंसलिंग फॉलो-अप में step-by-step मार्गदर्शन देता है।"
     },
     {
-      q: "क्या वैशाली एजुकेशन एडमिशन या छात्रवृत्ति की गारंटी देता है?",
-      a: "नहीं। वैशाली एजुकेशन केवल काउंसलिंग और प्रक्रिया मार्गदर्शन (admission guidance & process support) प्रदान करता है। अंतिम प्रवेश, सीट आवंटन और छात्रवृत्ति स्वीकृति संबंधित कॉलेज, विश्वविद्यालय, परिषद या सरकारी प्राधिकरण के नियमों, पात्रता और दस्तावेज़ सत्यापन पर निर्भर करती है।"
+      q: "क्या Edukonect एडमिशन या छात्रवृत्ति की गारंटी देता है?",
+      a: "नहीं। Edukonect Education Consultancy केवल काउंसलिंग और प्रक्रिया मार्गदर्शन (admission guidance & process support) प्रदान करता है। अंतिम प्रवेश, सीट आवंटन और छात्रवृत्ति स्वीकृति संबंधित कॉलेज, विश्वविद्यालय, परिषद या सरकारी प्राधिकरण के नियमों, पात्रता और दस्तावेज़ सत्यापन पर निर्भर करती है।"
     },
     {
       q: "एडमिशन के लिए सामान्यतः कौन-कौन से दस्तावेज़ (Documents) आवश्यक होते हैं?",

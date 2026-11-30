@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VAISHALI EDUCATION - INTERACTIVE BEHAVIOUR & DYNAMIC RENDERING
+   EDUKONECT EDUCATION CONSULTANCY - INTERACTIVE BEHAVIOUR & DYNAMIC RENDERING
    Pure Vanilla JavaScript (works over HTTP/HTTPS and file://)
    ========================================================================== */
 (function () {
@@ -306,7 +306,7 @@
         </div>
         <div class="cc-actions">
           <a href="pricing.html" class="cc-action-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/></svg>
             ${escapeHtml(course.feeNote)}
           </a>
           <a href="${waLink("Hello Edukonect Education Consultancy, please share admission details for " + course.name)}" target="_blank" rel="noopener noreferrer" class="cc-action-btn">
@@ -590,8 +590,11 @@
             <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:8px;"><strong>Eligibility:</strong> ${escapeHtml(course.eligibility)}</p>
             <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:8px;">${/^Total Fees:/i.test(course.feeNote) ? `<strong>${escapeHtml(course.feeNote)}</strong>` : `<strong>Fee Indication:</strong> ${escapeHtml(course.feeNote)}`}</p>
             <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:16px;"><strong>Career Focus:</strong> ${escapeHtml(course.path)}</p>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <span class="fc-badge-free" style="padding:3px 10px;font-size:0.68rem;">★ FREE COUNSELLING AVAILABLE</span>
+            </div>
             <div style="display:flex;gap:10px;flex-wrap:wrap;">
-              <a href="registration.html?course=${encodeURIComponent(course.name)}" class="btn-primary">Register for ${escapeHtml(course.shortName)}</a>
+              <a href="registration.html?course=${encodeURIComponent(course.name)}" class="fc-cta-btn" style="padding:11px 20px;font-size:0.86rem;">GET FREE COUNSELLING →</a>
               <a href="${waLink("Hello Edukonect Education Consultancy, please share admission details, colleges & fees for " + course.name)}" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="color:var(--navy);border-color:var(--navy);">WhatsApp Counselling</a>
             </div>
           </div>
@@ -626,7 +629,7 @@
         <div class="info-card">
           <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin-bottom:12px;">एडमिशन से पहले जानकारी की पुष्टि करें</h3>
           <p style="font-size:0.9rem;color:var(--slate-600);line-height:1.65;margin-bottom:12px;">
-            कॉलेज से मौजूदा सत्र की संबद्धता, संबंधित नियामक की स्वीकृति (UGC / INC / PCI / AICTE जहाँ लागू हो), कुल फीस और प्रवेश नियम लिखित में माँगें। Vaishali Education प्रवेश मार्गदर्शन एवं प्रक्रिया सहायता प्रदान करता है — कोई "guarantee" दावा नहीं करता।
+            कॉलेज से मौजूदा सत्र की संबद्धता, संबंधित नियामक की स्वीकृति (UGC / INC / PCI / AICTE जहाँ लागू हो), कुल फीस और प्रवेश नियम लिखित में माँगें। Edukonect Education Consultancy प्रवेश मार्गदर्शन एवं प्रक्रिया सहायता प्रदान करता है — कोई "guarantee" दावा नहीं करता।
           </p>
             <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <a href="tel:9580001268" class="cc-btn-primary" style="flex:none;padding:9px 16px;">Call 9580001268</a>
@@ -755,7 +758,7 @@
     items.forEach((item) => {
       item.addEventListener("click", () => {
         if (imgEl) imgEl.src = item.getAttribute("data-lightbox-src");
-        if (imgEl) imgEl.alt = item.getAttribute("data-lightbox-caption") || "Vaishali Education";
+        if (imgEl) imgEl.alt = item.getAttribute("data-lightbox-caption") || "Edukonect Education Consultancy";
         if (capEl) capEl.textContent = item.getAttribute("data-lightbox-caption") || "";
         modal.classList.add("is-open");
       });
@@ -974,7 +977,7 @@
         <div class="info-card" style="padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
           <div style="min-width:0;">
             <strong style="font-size:0.92rem;color:var(--navy);display:block;">${escapeHtml(col)}</strong>
-            <span style="font-size:0.78rem;color:var(--slate-500);">Listed in Vaishali Education Registration Options</span>
+            <span style="font-size:0.78rem;color:var(--slate-500);">Available for Admission Guidance via Edukonect</span>
           </div>
           <a href="registration.html?college=${encodeURIComponent(col)}" class="cc-btn-apply" style="flex:none;padding:7px 12px;font-size:0.76rem;">Enquire</a>
         </div>
@@ -1041,5 +1044,14 @@
     initGuidedColleges();
     initGuidesAndNews();
     initForms();
+
+    qsa("[data-focus-enquiry]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nameInput = qs("#homeEnqName");
+        if (nameInput) {
+          setTimeout(() => nameInput.focus({ preventScroll: true }), 450);
+        }
+      });
+    });
   });
 })();
