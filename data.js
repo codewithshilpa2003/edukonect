@@ -29,22 +29,24 @@ window.VE_DATA = {
 
   team: [
     {
-      name: "Birendra Kumar",
-      role: "संस्थापक एवं प्रबंध निदेशक (Founder & Managing Director)",
-      badge: "काउंसलिंग नेतृत्व",
+      name: "Vikas S. Pathak",
+      role: "Co-Founder",
+      qualification: "MBA – Business Design",
+      badge: "Co-Founder • Leadership",
       location: "रामपुर, जौनपुर, उत्तर प्रदेश",
-      phoneDisplay: "9580001268 / 9235006155",
-      bio: "Edukonect Education Consultancy के माध्यम से छात्र मार्गदर्शन, टीम संचालन तथा प्रवेश सहायता का नेतृत्व करते हैं।",
-      image: "assets/img/team/birendra-kumar-chairman-profile.jpeg"
+      phoneDisplay: "9580001268",
+      bio: "Edukonect Education Consultancy में शैक्षणिक परामर्श, छात्र मार्गदर्शन तथा प्रवेश सहायता का नेतृत्व करते हैं।",
+      image: "assets/img/team/vikas-s-pathak-co-founder.jpg"
     },
     {
-      name: "Raushan Kumar",
-      role: "अध्यक्ष / डायरेक्टर (Chairman & Director)",
-      badge: "संस्थागत नेतृत्व",
+      name: "Dr. Lalita S. Pathak",
+      role: "Founder",
+      qualification: "BHMS (Mumbai)",
+      badge: "Founder • Leadership",
       location: "Rampur, Jaunpur, UP",
-      phoneDisplay: "9580001268 / 9235006155",
-      bio: "कंसल्टेंसी कार्यप्रणाली पर नजर रखते हैं और यह सुनिश्चित करते हैं कि छात्रों को सही और पारदर्शी प्रवेश सहायता मिले।",
-      image: "assets/img/team/raushan-kumar-admission-director-profile.jpeg"
+      phoneDisplay: "9235006155",
+      bio: "कंसल्टेंसी कार्यप्रणाली पर नजर रखती हैं और यह सुनिश्चित करती हैं कि छात्रों को सही और पारदर्शी प्रवेश सहायता मिले।",
+      image: "assets/img/team/dr-lalita-s-pathak-founder.jpg"
     }
   ],
 
