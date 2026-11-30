@@ -3419,3 +3419,238 @@ button, input, select, textarea {
     font-size: 0.9rem;
   }
 }
+
+/* ==========================================================================
+   17. FREE COUNSELLING QR CODE FEATURE (.qr-root & .qr-mini-card)
+   ========================================================================== */
+.qr-root {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  padding: clamp(24px, 3.6vw, 42px) 0 10px;
+}
+
+.qr-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(130deg, #0D1B3E 0%, #152856 60%, #0f214b 100%);
+  border: 2px solid rgba(232, 184, 75, 0.72);
+  box-shadow: 0 20px 50px rgba(13, 27, 62, 0.22), 0 0 28px rgba(200, 151, 42, 0.14);
+  padding: clamp(24px, 3.6vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vw, 48px);
+}
+
+.qr-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(180deg, #E8B84B 0%, #C8972A 100%);
+}
+
+.qr-card::after {
+  content: '';
+  position: absolute;
+  top: -70px;
+  right: -60px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 184, 75, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.qr-left {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.qr-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.qr-sub-tag {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold-pale);
+  letter-spacing: 0.03em;
+}
+
+.qr-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.55rem, 3vw, 2.3rem);
+  font-weight: 900;
+  color: var(--gold-light);
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.qr-hindi-title {
+  font-size: clamp(1.08rem, 1.9vw, 1.35rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.qr-desc {
+  color: #dbe6f6;
+  font-size: clamp(0.92rem, 1.4vw, 1rem);
+  line-height: 1.65;
+  max-width: 640px;
+  margin-bottom: 20px;
+}
+
+.qr-cta-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.qr-support-text {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--gold-pale);
+}
+
+.qr-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.qr-frame {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 18px;
+  border: 2.5px solid var(--gold-light);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.qr-card:hover .qr-frame {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
+}
+
+.qr-img {
+  width: 176px;
+  height: 176px;
+  display: block;
+  object-fit: contain;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.qr-frame-caption {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold-pale);
+  text-align: center;
+}
+
+/* Compact QR Code inside Contact / Free Counselling sections */
+.qr-mini-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, #0D1B3E 0%, #152856 100%);
+  border: 1.5px solid rgba(200, 151, 42, 0.55);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 10px 26px rgba(13, 27, 62, 0.14);
+}
+
+.qr-mini-box {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid var(--gold-light);
+  flex-shrink: 0;
+}
+
+.qr-img-mini {
+  width: 88px;
+  height: 88px;
+  display: block;
+  object-fit: contain;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.qr-mini-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.qr-mini-title {
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.qr-mini-sub {
+  color: #dbe6f6;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.qr-mini-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+
+@media (max-width: 860px) {
+  .qr-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 26px 20px;
+  }
+  .qr-badge-row,
+  .qr-cta-wrap {
+    justify-content: center;
+  }
+  .qr-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .qr-right {
+    width: 100%;
+    align-items: center;
+  }
+}
+
+@media (max-width: 540px) {
+  .qr-cta-btn {
+    width: 100%;
+  }
+  .qr-img {
+    width: 164px;
+    height: 164px;
+  }
+  .qr-mini-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
