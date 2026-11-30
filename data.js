@@ -13,8 +13,8 @@ window.VE_DATA = {
     phoneSecondaryHref: "tel:9235006155",
     whatsappNumber: "9235006155",
     whatsappHref: "https://wa.me/9235006155",
-    email: "imvikasvandana@gmail.com",
-    emailHref: "mailto:imvikasvandana@gmail.com",
+    email: "edukonectinfo@gmail.com",
+    emailHref: "mailto:edukonectinfo@gmail.com",
     address: "Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India.",
     addressShort: "Pathak Complex, 1st Floor, Rampur, Jaunpur, UP – 222203",
     logo: "assets/images/edukonect-logo.png"
@@ -1113,7 +1113,7 @@ window.VE_DATA = {
     },
     {
       q: "काउंसलिंग के लिए Edukonect से कैसे संपर्क करें?",
-      a: "आप हमारे कार्यालय (Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India) पर आ सकते हैं, 9580001268 या 9235006155 पर कॉल कर सकते हैं, 9235006155 पर WhatsApp कर सकते हैं, अथवा imvikasvandana@gmail.com पर ईमेल कर सकते हैं।"
+      a: "आप हमारे कार्यालय (Pathak Complex, 1st Floor, Near Banshilal Inter College, Rampur, Jaunpur, Uttar Pradesh – 222203, India) पर आ सकते हैं, 9580001268 या 9235006155 पर कॉल कर सकते हैं, 9235006155 पर WhatsApp कर सकते हैं, अथवा edukonectinfo@gmail.com पर ईमेल कर सकते हैं।"
     }
   ]
 };
