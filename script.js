@@ -128,9 +128,11 @@
         if (!q) return c.popular;
         return (
           c.name.toLowerCase().includes(q) ||
+          (c.shortName || "").toLowerCase().includes(q) ||
           c.group.toLowerCase().includes(q) ||
           c.path.toLowerCase().includes(q) ||
-          c.eligibility.toLowerCase().includes(q)
+          c.eligibility.toLowerCase().includes(q) ||
+          (c.feeNote || "").toLowerCase().includes(q)
         );
       }).slice(0, 8);
 
@@ -279,7 +281,7 @@
         <div class="cc-header">
           <div class="cc-header-inner">
             <div class="cc-logo-wrap">
-              <img src="${escapeHtml(course.cardImage || course.image)}" alt="${escapeHtml(course.name)} - Vaishali Education" loading="lazy">
+              <img src="${escapeHtml(course.cardImage || course.image)}" alt="${escapeHtml(course.name)} - Edukonect" loading="lazy">
             </div>
             <div style="flex:1;min-width:0;">
               <a href="course-detail.html?course=${encodeURIComponent(course.slug)}">
@@ -376,8 +378,10 @@
         const groupOk = activeGroup === "all" || c.group === activeGroup;
         const qOk = !q ||
           c.name.toLowerCase().includes(q) ||
+          (c.shortName || "").toLowerCase().includes(q) ||
           c.group.toLowerCase().includes(q) ||
           c.eligibility.toLowerCase().includes(q) ||
+          (c.feeNote || "").toLowerCase().includes(q) ||
           c.description.toLowerCase().includes(q);
         return groupOk && qOk;
       });
@@ -469,7 +473,7 @@
           c.qualifications.includes(qual) ||
           (qual === "nursing-qualified" && (c.qualifications.includes("nursing-professional") || c.qualifications.includes("nursing-graduate")));
         const intOk = interest === "all" || c.interests.includes(interest);
-        const searchOk = !q || c.name.toLowerCase().includes(q) || c.group.toLowerCase().includes(q) || c.path.toLowerCase().includes(q);
+        const searchOk = !q || c.name.toLowerCase().includes(q) || (c.shortName || "").toLowerCase().includes(q) || c.group.toLowerCase().includes(q) || c.path.toLowerCase().includes(q) || (c.feeNote || "").toLowerCase().includes(q);
         return qualOk && intOk && searchOk;
       });
 
@@ -584,7 +588,7 @@
             </div>
             <h2 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--navy);margin-bottom:10px;">${escapeHtml(course.name)} — Quick Highlights</h2>
             <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:8px;"><strong>Eligibility:</strong> ${escapeHtml(course.eligibility)}</p>
-            <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:8px;"><strong>Fee Indication:</strong> ${escapeHtml(course.feeNote)}</p>
+            <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:8px;">${/^Total Fees:/i.test(course.feeNote) ? `<strong>${escapeHtml(course.feeNote)}</strong>` : `<strong>Fee Indication:</strong> ${escapeHtml(course.feeNote)}`}</p>
             <p style="font-size:0.92rem;color:var(--slate-600);margin-bottom:16px;"><strong>Career Focus:</strong> ${escapeHtml(course.path)}</p>
             <div style="display:flex;gap:10px;flex-wrap:wrap;">
               <a href="registration.html?course=${encodeURIComponent(course.name)}" class="btn-primary">Register for ${escapeHtml(course.shortName)}</a>
@@ -785,9 +789,16 @@
 
     function render() {
       const q = (search ? search.value : "").trim().toLowerCase();
-      const rows = DATA.fees.filter((f) =>
-        !q || f.course.toLowerCase().includes(q) || f.eligibility.toLowerCase().includes(q)
-      );
+      const rows = DATA.fees.filter((f) => {
+        if (!q) return true;
+        const qNorm = q.replace(/\s+/g, "");
+        return (
+          f.course.toLowerCase().includes(q) ||
+          f.course.toLowerCase().replace(/\s+/g, "").includes(qNorm) ||
+          f.eligibility.toLowerCase().includes(q) ||
+          f.fee.toLowerCase().includes(q)
+        );
+      });
       tbody.innerHTML = rows.map((f) => `
         <tr>
           <td>${f.sno}</td>

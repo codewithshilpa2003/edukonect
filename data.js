@@ -321,19 +321,20 @@ window.VE_DATA = {
       duration: "Usually 2 Years",
       level: "Diploma",
       eligibility: "10+2 with Science (PCB / PCM)",
-      feeNote: "₹1,20,000 से शुरू",
+      feeNote: "Total Fees: ₹90,000/-",
       path: "Pharmacy practice and medicines",
       image: "assets/img/courses/courses-details/d-pharma.jpg",
       cardImage: "assets/img/courses/d-pharma.jpg",
       popular: true,
-      description: "D.Pharm admission guidance in Bihar with pharmacy college options, eligibility, fees, document checklist and counselling support.",
+      description: "D.Pharm (D.Pharma) admission guidance with pharmacy college options, eligibility, Total Fees: ₹90,000/-, document checklist and counselling support.",
       overview: [
         "D.Pharm course students को pharmacy practice की foundation देता है — drug handling, dispensing, storage और basic patient counseling। यह diploma early career start करने वाले students के लिए practical option है।",
-        "D.Pharm course की कुल अवधि सामान्यतः 2 वर्ष होती है (theory + practical)।"
+        "D.Pharm (D.Pharma) course की कुल अवधि सामान्यतः 2 वर्ष होती है (theory + practical) और इसका कुल शुल्क Total Fees: ₹90,000/- है।"
       ],
       subjects: ["Pharmaceutics", "Pharmaceutical Chemistry", "Pharmacognosy", "Human Anatomy & Physiology", "Pharmacology", "Hospital & Clinical Pharmacy"],
       careers: ["Registered Pharmacist", "Hospital Pharmacy", "Retail Medical Store / Wholesale Pharmacy", "Pharma Sales & Distribution"],
       faqs: [
+        { q: "D.Pharm (D.Pharma) की कुल फीस कितनी है?", a: "D.Pharm (2 Years) के लिए Total Fees: ₹90,000/- है।" },
         { q: "D.Pharm के लिए क्या दस्तावेज़ लगते हैं?", a: "10th/12th marksheet, Aadhaar/ID proof, passport photos, migration/TC और category certificate (यदि लागू हो)।" }
       ]
     },
@@ -929,7 +930,7 @@ window.VE_DATA = {
     { sno: 3, course: "B.Sc. Nursing", duration: "4 Years", eligibility: "10+2 (Biology)", fee: "₹5,90,000 से शुरू" },
     { sno: 4, course: "Post Basic Nursing", duration: "2 Years", eligibility: "10+2 (with GNM)", fee: "₹1,30,000 से शुरू" },
     { sno: 5, course: "M.Sc. Nursing", duration: "2 Years", eligibility: "10+2 (with B.Sc.)", fee: "₹2,50,000 से शुरू" },
-    { sno: 6, course: "D. Pharma", duration: "2 Years", eligibility: "10+2 (with Science)", fee: "₹1,20,000 से शुरू" },
+    { sno: 6, course: "D. Pharma", duration: "2 Years", eligibility: "10+2 (with Science)", fee: "Total Fees: ₹90,000/-" },
     { sno: 7, course: "B. Pharma", duration: "4 Years", eligibility: "10+2 (Science)", fee: "₹4,20,000 से शुरू" },
     { sno: 8, course: "B.P.T", duration: "4 Years 6 Months", eligibility: "10+2 (Biology)", fee: "₹3,00,000 से शुरू" },
     { sno: 9, course: "D.M.L.T", duration: "2 Years", eligibility: "10+2 (Biology)", fee: "₹45,000 से शुरू" },
