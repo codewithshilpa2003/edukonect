@@ -3034,9 +3034,15 @@ button, input, select, textarea {
 .benefit-card--featured {
   grid-column: span 3;
   background: linear-gradient(135deg, #0D1B3E 0%, #152856 100%);
-  border: 1.5px solid rgba(200, 151, 42, 0.48);
-  box-shadow: 0 14px 36px rgba(13, 27, 62, 0.16);
+  border: 1.5px solid rgba(232, 184, 75, 0.58);
+  box-shadow: 0 14px 36px rgba(13, 27, 62, 0.18);
   color: #ffffff;
+}
+
+.benefit-card--col2 {
+  grid-column: span 2;
+  border-color: rgba(232, 184, 75, 0.65);
+  box-shadow: 0 16px 38px rgba(13, 27, 62, 0.20);
 }
 
 .benefit-card--featured::after {
@@ -3220,6 +3226,7 @@ button, input, select, textarea {
     gap: 16px;
   }
   .benefit-card--featured,
+  .benefit-card--col2,
   .benefit-card--standard {
     grid-column: span 1;
   }
@@ -3237,6 +3244,7 @@ button, input, select, textarea {
     padding: 22px 20px;
   }
   .benefit-card--featured,
+  .benefit-card--col2,
   .benefit-card--standard,
   .benefit-card--last {
     grid-column: span 1;
